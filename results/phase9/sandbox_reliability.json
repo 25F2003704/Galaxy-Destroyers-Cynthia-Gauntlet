@@ -1,0 +1,101 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "policy_file": "results/phase9/final_policy.py",
+  "policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+  "file_size_bytes": 24614,
+  "windows_cmdline_safe_under_25kb": true,
+  "ast_violations": [],
+  "has_choose_move": true,
+  "true_cold_start_ms_samples": [
+    127.46,
+    94.982,
+    92.096
+  ],
+  "true_cold_start_mean_ms": 104.846,
+  "boundary_tests": {
+    "long_turn_45": {
+      "legal": true,
+      "fallback": null,
+      "action": {
+        "action": "move",
+        "index": 1
+      }
+    },
+    "forced_replacement": {
+      "legal": true,
+      "fallback": null,
+      "action": {
+        "action": "switch",
+        "index": 2
+      }
+    },
+    "struggle_only": {
+      "legal": true,
+      "fallback": null,
+      "action": {
+        "action": "struggle"
+      }
+    },
+    "low_pp_1": {
+      "legal": true,
+      "fallback": null,
+      "action": {
+        "action": "move",
+        "index": 1
+      }
+    },
+    "unexpected_opp_and_move": {
+      "legal": true,
+      "fallback": null,
+      "action": {
+        "action": "move",
+        "index": 0
+      }
+    }
+  },
+  "live_sandbox_battles": 400,
+  "by_variant": {
+    "public": {
+      "battles": 80,
+      "wins": 77,
+      "win_rate": 0.9625
+    },
+    "offensive": {
+      "battles": 80,
+      "wins": 76,
+      "win_rate": 0.95
+    },
+    "defensive": {
+      "battles": 80,
+      "wins": 73,
+      "win_rate": 0.9125
+    },
+    "speed": {
+      "battles": 80,
+      "wins": 75,
+      "win_rate": 0.9375
+    },
+    "status": {
+      "battles": 80,
+      "wins": 76,
+      "win_rate": 0.95
+    }
+  },
+  "overall_sandbox_wins": 377,
+  "battle_level_parity": "400/400",
+  "battle_level_parity_rate": 1.0,
+  "turn_level_parity": "6652/6652",
+  "turn_level_parity_rate": 1.0,
+  "steady_mean_ms": 0.613,
+  "steady_p95_ms": 0.962,
+  "steady_p99_ms": 1.144,
+  "steady_max_ms": 7.866,
+  "inproc_mean_ms": 0.2491,
+  "estimated_ipc_overhead_ms": 0.364,
+  "timeouts": 0,
+  "exceptions": 0,
+  "illegal_actions": 0,
+  "fallbacks": 0,
+  "wall_seconds": 15.03,
+  "sandbox_bps": 26.62
+}

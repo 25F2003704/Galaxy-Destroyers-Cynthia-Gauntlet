@@ -1,0 +1,127 @@
+{
+  "base_stage_probabilities": [
+    0.0625,
+    0.125,
+    0.25,
+    0.3333333333333333,
+    0.5
+  ],
+  "primary_scenarios": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "secondary_sensitivity_scenarios": [
+    "C3_15X"
+  ],
+  "scenarios": {
+    "C0": {
+      "id": "C0",
+      "label": "baseline_nominal",
+      "formula": "p_new = p_orig",
+      "crit_multiplier": 2.0,
+      "probs": [
+        0.0625,
+        0.125,
+        0.25,
+        0.33333333,
+        0.5
+      ],
+      "is_stress_only": false,
+      "description": "Exact nominal updated_simulator stage probabilities (1/16, 1/8, 1/4, 1/3, 1/2), 2.0x crit."
+    },
+    "C1": {
+      "id": "C1",
+      "label": "multiplicative_1_2x",
+      "formula": "p_new = min(1.0, 1.2 * p_orig)",
+      "crit_multiplier": 2.0,
+      "probs": [
+        0.075,
+        0.15,
+        0.3,
+        0.4,
+        0.6
+      ],
+      "is_stress_only": false,
+      "description": "Multiplicative 1.2x scaling of baseline stage probabilities (e.g. 0.075 at stage 0, 0.15 at stage 1)."
+    },
+    "C2": {
+      "id": "C2",
+      "label": "floor_0_20",
+      "formula": "p_new = max(p_orig, 0.20)",
+      "crit_multiplier": 2.0,
+      "probs": [
+        0.2,
+        0.2,
+        0.25,
+        0.33333333,
+        0.5
+      ],
+      "is_stress_only": false,
+      "description": "Floor crit rate at 0.20 (stage 0/1 become 0.20; higher stages retain 0.25, 1/3, 0.50)."
+    },
+    "C3": {
+      "id": "C3",
+      "label": "additive_plus_0_20",
+      "formula": "p_new = min(1.0, p_orig + 0.20)",
+      "crit_multiplier": 2.0,
+      "probs": [
+        0.2625,
+        0.325,
+        0.45,
+        0.53333333,
+        0.7
+      ],
+      "is_stress_only": false,
+      "description": "Additive +0.20 crit shift (stage 0 -> 0.2625, stage 1 -> 0.325, stage 2 -> 0.45)."
+    },
+    "C4": {
+      "id": "C4",
+      "label": "flat_0_20",
+      "formula": "p_new = 0.20",
+      "crit_multiplier": 2.0,
+      "probs": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "is_stress_only": false,
+      "description": "Uniform flat 0.20 critical-hit probability across all moves ignoring high-crit stages."
+    },
+    "C5": {
+      "id": "C5",
+      "label": "extreme_plus_0_2875",
+      "formula": "p_new = min(1.0, p_orig + 0.2875)",
+      "crit_multiplier": 2.0,
+      "probs": [
+        0.35,
+        0.4125,
+        0.5375,
+        0.62083333,
+        0.7875
+      ],
+      "is_stress_only": true,
+      "description": "Extreme additive stress scenario (stage 0 -> 0.35, stage 1 -> 0.4125). Stress margin only."
+    },
+    "C3_15X": {
+      "id": "C3_15X",
+      "label": "secondary_crit_mult_1_5x",
+      "formula": "p_new = min(1.0, p_orig + 0.20), mult = 1.5",
+      "crit_multiplier": 1.5,
+      "probs": [
+        0.2625,
+        0.325,
+        0.45,
+        0.53333333,
+        0.7
+      ],
+      "is_stress_only": true,
+      "description": "Non-confirmed secondary sensitivity check combining C3 probabilities with 1.5x Gen 6+ crit damage."
+    }
+  }
+}

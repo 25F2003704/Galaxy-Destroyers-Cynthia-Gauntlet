@@ -1,0 +1,137 @@
+{
+  "c0_vs_official_parity": {
+    "battles_tested": 20,
+    "parity_failures": 0,
+    "all_exact_match": true,
+    "sample_check": {
+      "seed": 5000000,
+      "same_winner": true,
+      "same_turns": true,
+      "same_full_log": true,
+      "log_events": 69
+    }
+  },
+  "empirical_crit_frequencies": {
+    "C0": {
+      "stage_0": {
+        "expected_p": 0.0625,
+        "empirical_p": 0.055769,
+        "crits": 58,
+        "hits": 1040,
+        "std_err": 0.007506,
+        "z_score": 0.897,
+        "within_3_5_sigma": true
+      },
+      "stage_1": {
+        "expected_p": 0.125,
+        "empirical_p": 0.127953,
+        "crits": 130,
+        "hits": 1016,
+        "std_err": 0.010376,
+        "z_score": 0.285,
+        "within_3_5_sigma": true
+      }
+    },
+    "C1": {
+      "stage_0": {
+        "expected_p": 0.075,
+        "empirical_p": 0.06749,
+        "crits": 71,
+        "hits": 1052,
+        "std_err": 0.008121,
+        "z_score": 0.925,
+        "within_3_5_sigma": true
+      },
+      "stage_1": {
+        "expected_p": 0.15,
+        "empirical_p": 0.12793,
+        "crits": 131,
+        "hits": 1024,
+        "std_err": 0.011158,
+        "z_score": 1.978,
+        "within_3_5_sigma": true
+      }
+    },
+    "C2": {
+      "stage_0": {
+        "expected_p": 0.2,
+        "empirical_p": 0.20199,
+        "crits": 203,
+        "hits": 1005,
+        "std_err": 0.012618,
+        "z_score": 0.158,
+        "within_3_5_sigma": true
+      },
+      "stage_1": {
+        "expected_p": 0.2,
+        "empirical_p": 0.206997,
+        "crits": 213,
+        "hits": 1029,
+        "std_err": 0.01247,
+        "z_score": 0.561,
+        "within_3_5_sigma": true
+      }
+    },
+    "C3": {
+      "stage_0": {
+        "expected_p": 0.2625,
+        "empirical_p": 0.26992,
+        "crits": 271,
+        "hits": 1004,
+        "std_err": 0.013886,
+        "z_score": 0.534,
+        "within_3_5_sigma": true
+      },
+      "stage_1": {
+        "expected_p": 0.325,
+        "empirical_p": 0.341487,
+        "crits": 349,
+        "hits": 1022,
+        "std_err": 0.014651,
+        "z_score": 1.125,
+        "within_3_5_sigma": true
+      }
+    },
+    "C4": {
+      "stage_0": {
+        "expected_p": 0.2,
+        "empirical_p": 0.200976,
+        "crits": 206,
+        "hits": 1025,
+        "std_err": 0.012494,
+        "z_score": 0.078,
+        "within_3_5_sigma": true
+      },
+      "stage_1": {
+        "expected_p": 0.2,
+        "empirical_p": 0.181551,
+        "crits": 185,
+        "hits": 1019,
+        "std_err": 0.012531,
+        "z_score": 1.472,
+        "within_3_5_sigma": true
+      }
+    },
+    "C5": {
+      "stage_0": {
+        "expected_p": 0.35,
+        "empirical_p": 0.351616,
+        "crits": 359,
+        "hits": 1021,
+        "std_err": 0.014927,
+        "z_score": 0.108,
+        "within_3_5_sigma": true
+      },
+      "stage_1": {
+        "expected_p": 0.4125,
+        "empirical_p": 0.423039,
+        "crits": 426,
+        "hits": 1007,
+        "std_err": 0.015513,
+        "z_score": 0.679,
+        "within_3_5_sigma": true
+      }
+    }
+  },
+  "all_frequencies_within_bounds": true
+}

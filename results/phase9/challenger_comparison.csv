@@ -1,0 +1,8 @@
+candidate,split,fitness_F,canonical_macro,q10_roster,worst_roster,public_win_rate,avg_win_turns,fallbacks
+frozen_phase8_champion,dev_1040,0.948891,0.95952,0.9,0.7,0.965,12.798,0
+challenger_weavile_aerial_ace,dev_1040,0.947556,0.95714,0.9,0.7,0.965,12.807,0
+challenger_ralts_lead,dev_1040,0.963972,0.97143,0.9,0.8,0.98,12.417,0
+challenger_gallade_closer,dev_1040,0.909022,0.92143,0.8,0.7,0.93,12.92,0
+challenger_p2_ko20,dev_1040,0.948891,0.95952,0.9,0.7,0.965,12.787,0
+frozen_phase8_champion,final_paired_2080,0.954987,0.96905,0.9,0.8,0.9575,12.885,0
+challenger_ralts_lead,final_paired_2080,0.945252,0.96667,0.9,0.7,0.9425,12.43,0

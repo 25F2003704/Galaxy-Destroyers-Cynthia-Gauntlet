@@ -1,0 +1,920 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "holdout_schedule": "84 rosters x 6 configs x 4 seeds = 2,016 canonical + 200 public fair per arm",
+  "arms": [
+    {
+      "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+      "policy": "P2",
+      "fitness_F": 0.95154,
+      "canonical": {
+        "battles": 2016,
+        "wins": 1936,
+        "losses": 80,
+        "win_rate": 0.96032,
+        "macro_mean": 0.96032,
+        "q10_roster": 0.8875,
+        "worst_roster": 0.79167,
+        "raw_q10_roster": 0.8875,
+        "raw_worst_roster": 0.79167,
+        "avg_turns_in_wins": 12.95,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.99091,
+          "defensive_l6": 0.91667,
+          "ko": 0.99296,
+          "mixed": 0.99615,
+          "offensive_l6": 0.94841,
+          "public_l6": 0.93116,
+          "speed_l6": 0.94672,
+          "status_l6": 0.95833
+        },
+        "by_family": {
+          "aggressive": 0.95833,
+          "coverage": 0.9675,
+          "high_accuracy": 0.96394,
+          "optimized": 0.95,
+          "strength": 0.96212
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.00421,
+        "stratified_macro_ci95_approx": [
+          0.95206,
+          0.96857
+        ],
+        "roster_iqr": [
+          0.91667,
+          1.0
+        ],
+        "roster_median": 0.95833
+      },
+      "public": {
+        "battles": 200,
+        "wins": 193,
+        "losses": 7,
+        "win_rate": 0.965,
+        "avg_turns_in_wins": 13.114,
+        "mean_enemy_kos": 5.96,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.92953,
+        0.98294
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 0.0
+    },
+    {
+      "arm_label": "phase8_champion + P2_mean_threat",
+      "policy": "P2",
+      "fitness_F": 0.949004,
+      "canonical": {
+        "battles": 2016,
+        "wins": 1933,
+        "losses": 83,
+        "win_rate": 0.95883,
+        "macro_mean": 0.95883,
+        "q10_roster": 0.8875,
+        "worst_roster": 0.79167,
+        "raw_q10_roster": 0.8875,
+        "raw_worst_roster": 0.79167,
+        "avg_turns_in_wins": 12.95,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.99091,
+          "defensive_l6": 0.91667,
+          "ko": 0.99296,
+          "mixed": 0.99615,
+          "offensive_l6": 0.94444,
+          "public_l6": 0.93116,
+          "speed_l6": 0.94672,
+          "status_l6": 0.95
+        },
+        "by_family": {
+          "aggressive": 0.95833,
+          "coverage": 0.9625,
+          "high_accuracy": 0.96154,
+          "optimized": 0.95,
+          "strength": 0.96212
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.00429,
+        "stratified_macro_ci95_approx": [
+          0.95042,
+          0.96724
+        ],
+        "roster_iqr": [
+          0.91667,
+          1.0
+        ],
+        "roster_median": 0.95833
+      },
+      "public": {
+        "battles": 200,
+        "wins": 192,
+        "losses": 8,
+        "win_rate": 0.96,
+        "avg_turns_in_wins": 13.161,
+        "mean_enemy_kos": 5.955,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.92307,
+        0.97959
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 0.0
+    },
+    {
+      "arm_label": "phase8_default_champion + P0",
+      "policy": "P0",
+      "fitness_F": 0.814843,
+      "canonical": {
+        "battles": 2016,
+        "wins": 1678,
+        "losses": 338,
+        "win_rate": 0.83234,
+        "macro_mean": 0.83234,
+        "q10_roster": 0.6375,
+        "worst_roster": 0.45833,
+        "raw_q10_roster": 0.6375,
+        "raw_worst_roster": 0.45833,
+        "avg_turns_in_wins": 13.251,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.85,
+          "defensive_l6": 0.8625,
+          "ko": 0.89437,
+          "mixed": 0.83462,
+          "offensive_l6": 0.80159,
+          "public_l6": 0.81884,
+          "speed_l6": 0.81967,
+          "status_l6": 0.77083
+        },
+        "by_family": {
+          "aggressive": 0.85156,
+          "coverage": 0.85,
+          "high_accuracy": 0.79327,
+          "optimized": 0.84762,
+          "strength": 0.82071
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.00788,
+        "stratified_macro_ci95_approx": [
+          0.8169,
+          0.84778
+        ],
+        "roster_iqr": [
+          0.79167,
+          0.91667
+        ],
+        "roster_median": 0.875
+      },
+      "public": {
+        "battles": 200,
+        "wins": 171,
+        "losses": 29,
+        "win_rate": 0.855,
+        "avg_turns_in_wins": 12.819,
+        "mean_enemy_kos": 5.775,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.79951,
+        0.89711
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 0.0
+    },
+    {
+      "arm_label": "phase3_champion + P2_mean_threat",
+      "policy": "P2",
+      "fitness_F": 0.783642,
+      "canonical": {
+        "battles": 2016,
+        "wins": 1693,
+        "losses": 323,
+        "win_rate": 0.83978,
+        "macro_mean": 0.83978,
+        "q10_roster": 0.6375,
+        "worst_roster": 0.41667,
+        "raw_q10_roster": 0.6375,
+        "raw_worst_roster": 0.41667,
+        "avg_turns_in_wins": 12.986,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.90455,
+          "defensive_l6": 0.8125,
+          "ko": 0.88732,
+          "mixed": 0.9,
+          "offensive_l6": 0.78571,
+          "public_l6": 0.81522,
+          "speed_l6": 0.82377,
+          "status_l6": 0.7875
+        },
+        "by_family": {
+          "aggressive": 0.88802,
+          "coverage": 0.7825,
+          "high_accuracy": 0.8726,
+          "optimized": 0.82381,
+          "strength": 0.83333
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.0076,
+        "stratified_macro_ci95_approx": [
+          0.82489,
+          0.85468
+        ],
+        "roster_iqr": [
+          0.75,
+          0.95833
+        ],
+        "roster_median": 0.875
+      },
+      "public": {
+        "battles": 200,
+        "wins": 151,
+        "losses": 49,
+        "win_rate": 0.755,
+        "avg_turns_in_wins": 13.007,
+        "mean_enemy_kos": 5.69,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.69096,
+        0.80943
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 0.0
+    },
+    {
+      "arm_label": "org_eval_script_team (run_1000) + org_best_ref",
+      "policy": "org_best",
+      "fitness_F": 0.745575,
+      "canonical": {
+        "battles": 2016,
+        "wins": 1512,
+        "losses": 504,
+        "win_rate": 0.75,
+        "macro_mean": 0.75,
+        "q10_roster": 0.54167,
+        "worst_roster": 0.20833,
+        "raw_q10_roster": 0.54167,
+        "raw_worst_roster": 0.20833,
+        "avg_turns_in_wins": 14.446,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.83182,
+          "defensive_l6": 0.70417,
+          "ko": 0.84155,
+          "mixed": 0.82308,
+          "offensive_l6": 0.67063,
+          "public_l6": 0.71014,
+          "speed_l6": 0.7377,
+          "status_l6": 0.675
+        },
+        "by_family": {
+          "aggressive": 0.70312,
+          "coverage": 0.775,
+          "high_accuracy": 0.72837,
+          "optimized": 0.78571,
+          "strength": 0.75505
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.00897,
+        "stratified_macro_ci95_approx": [
+          0.73243,
+          0.76757
+        ],
+        "roster_iqr": [
+          0.66667,
+          0.875
+        ],
+        "roster_median": 0.79167
+      },
+      "public": {
+        "battles": 200,
+        "wins": 166,
+        "losses": 34,
+        "win_rate": 0.83,
+        "avg_turns_in_wins": 15.554,
+        "mean_enemy_kos": 5.69,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.77184,
+        0.87572
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 7.43
+    },
+    {
+      "arm_label": "phase8_non_slaking_pivot + P3",
+      "policy": "P3",
+      "fitness_F": 0.627431,
+      "canonical": {
+        "battles": 2016,
+        "wins": 1438,
+        "losses": 578,
+        "win_rate": 0.71329,
+        "macro_mean": 0.71329,
+        "q10_roster": 0.54167,
+        "worst_roster": 0.29167,
+        "raw_q10_roster": 0.54167,
+        "raw_worst_roster": 0.29167,
+        "avg_turns_in_wins": 15.992,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.84091,
+          "defensive_l6": 0.59167,
+          "ko": 0.83803,
+          "mixed": 0.79615,
+          "offensive_l6": 0.65476,
+          "public_l6": 0.69203,
+          "speed_l6": 0.64344,
+          "status_l6": 0.6375
+        },
+        "by_family": {
+          "aggressive": 0.69271,
+          "coverage": 0.71,
+          "high_accuracy": 0.73077,
+          "optimized": 0.70476,
+          "strength": 0.72727
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.00951,
+        "stratified_macro_ci95_approx": [
+          0.69466,
+          0.73193
+        ],
+        "roster_iqr": [
+          0.625,
+          0.83333
+        ],
+        "roster_median": 0.75
+      },
+      "public": {
+        "battles": 200,
+        "wins": 107,
+        "losses": 93,
+        "win_rate": 0.535,
+        "avg_turns_in_wins": 16.748,
+        "mean_enemy_kos": 5.12,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.46587,
+        0.60281
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 0.0
+    },
+    {
+      "arm_label": "phase3_champion + P0",
+      "policy": "P0",
+      "fitness_F": 0.385931,
+      "canonical": {
+        "battles": 2016,
+        "wins": 1071,
+        "losses": 945,
+        "win_rate": 0.53125,
+        "macro_mean": 0.53125,
+        "q10_roster": 0.25,
+        "worst_roster": 0.0,
+        "raw_q10_roster": 0.25,
+        "raw_worst_roster": 0.0,
+        "avg_turns_in_wins": 14.556,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.65455,
+          "defensive_l6": 0.51667,
+          "ko": 0.65141,
+          "mixed": 0.56538,
+          "offensive_l6": 0.44841,
+          "public_l6": 0.45652,
+          "speed_l6": 0.45082,
+          "status_l6": 0.50833
+        },
+        "by_family": {
+          "aggressive": 0.59375,
+          "coverage": 0.425,
+          "high_accuracy": 0.57933,
+          "optimized": 0.5,
+          "strength": 0.56061
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.01008,
+        "stratified_macro_ci95_approx": [
+          0.51149,
+          0.55101
+        ],
+        "roster_iqr": [
+          0.375,
+          0.66667
+        ],
+        "roster_median": 0.54167
+      },
+      "public": {
+        "battles": 200,
+        "wins": 42,
+        "losses": 158,
+        "win_rate": 0.21,
+        "avg_turns_in_wins": 13.714,
+        "mean_enemy_kos": 4.27,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.15928,
+        0.27165
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 0.0
+    },
+    {
+      "arm_label": "org_example_best_team + org_best_ref",
+      "policy": "org_best",
+      "fitness_F": 0.084038,
+      "canonical": {
+        "battles": 2016,
+        "wins": 302,
+        "losses": 1714,
+        "win_rate": 0.1498,
+        "macro_mean": 0.1498,
+        "q10_roster": 0.0,
+        "worst_roster": 0.0,
+        "raw_q10_roster": 0.0,
+        "raw_worst_roster": 0.0,
+        "avg_turns_in_wins": 14.447,
+        "mean_enemy_kos": 0.0,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.26818,
+          "defensive_l6": 0.05833,
+          "ko": 0.30282,
+          "mixed": 0.33462,
+          "offensive_l6": 0.06349,
+          "public_l6": 0.05797,
+          "speed_l6": 0.05328,
+          "status_l6": 0.04583
+        },
+        "by_family": {
+          "aggressive": 0.14844,
+          "coverage": 0.165,
+          "high_accuracy": 0.16106,
+          "optimized": 0.11667,
+          "strength": 0.15909
+        }
+      },
+      "canonical_uncertainty": {
+        "fixed_rosters": 84,
+        "configs_per_roster_evals": 24,
+        "stratified_macro_se": 0.00747,
+        "stratified_macro_ci95_approx": [
+          0.13517,
+          0.16443
+        ],
+        "roster_iqr": [
+          0.04167,
+          0.20833
+        ],
+        "roster_median": 0.125
+      },
+      "public": {
+        "battles": 200,
+        "wins": 0,
+        "losses": 200,
+        "win_rate": 0.0,
+        "avg_turns_in_wins": null,
+        "mean_enemy_kos": 4.13,
+        "fallbacks": 0
+      },
+      "public_wilson_ci95": [
+        0.0,
+        0.01885
+      ],
+      "fallbacks": 0,
+      "wall_seconds": 0.0
+    }
+  ],
+  "stress_tests": [
+    {
+      "arm_label": "phase3_champion + P2_mean_threat",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "public",
+      "battles": 100,
+      "wins": 76,
+      "losses": 24,
+      "win_rate": 0.76,
+      "wilson_ci95": [
+        0.66768,
+        0.83309
+      ],
+      "avg_turns_in_wins": 13.237,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase3_champion + P2_mean_threat",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "offensive",
+      "battles": 100,
+      "wins": 73,
+      "losses": 27,
+      "win_rate": 0.73,
+      "wilson_ci95": [
+        0.63568,
+        0.8073
+      ],
+      "avg_turns_in_wins": 13.178,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase3_champion + P2_mean_threat",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "defensive",
+      "battles": 100,
+      "wins": 80,
+      "losses": 20,
+      "win_rate": 0.8,
+      "wilson_ci95": [
+        0.71117,
+        0.86663
+      ],
+      "avg_turns_in_wins": 13.575,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase3_champion + P2_mean_threat",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "speed",
+      "battles": 100,
+      "wins": 70,
+      "losses": 30,
+      "win_rate": 0.7,
+      "wilson_ci95": [
+        0.60415,
+        0.78105
+      ],
+      "avg_turns_in_wins": 13.557,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase3_champion + P2_mean_threat",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "status",
+      "battles": 100,
+      "wins": 86,
+      "losses": 14,
+      "win_rate": 0.86,
+      "wilson_ci95": [
+        0.77863,
+        0.91474
+      ],
+      "avg_turns_in_wins": 13.395,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase3_champion + P2_mean_threat",
+      "policy": "P2",
+      "mode": "runner_policy_redirect",
+      "variant": "policy (Giratina boss)",
+      "battles": 100,
+      "wins": 34,
+      "losses": 66,
+      "win_rate": 0.34,
+      "wilson_ci95": [
+        0.25462,
+        0.43722
+      ],
+      "avg_turns_in_wins": 13.471,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "org_eval_script_team (run_1000) + org_best_ref",
+      "policy": "org_best",
+      "mode": "fair_practice",
+      "variant": "public",
+      "battles": 100,
+      "wins": 82,
+      "losses": 18,
+      "win_rate": 0.82,
+      "wilson_ci95": [
+        0.73333,
+        0.883
+      ],
+      "avg_turns_in_wins": 15.415,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "org_eval_script_team (run_1000) + org_best_ref",
+      "policy": "org_best",
+      "mode": "fair_practice",
+      "variant": "offensive",
+      "battles": 100,
+      "wins": 91,
+      "losses": 9,
+      "win_rate": 0.91,
+      "wilson_ci95": [
+        0.83774,
+        0.95193
+      ],
+      "avg_turns_in_wins": 15.308,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "org_eval_script_team (run_1000) + org_best_ref",
+      "policy": "org_best",
+      "mode": "fair_practice",
+      "variant": "defensive",
+      "battles": 100,
+      "wins": 82,
+      "losses": 18,
+      "win_rate": 0.82,
+      "wilson_ci95": [
+        0.73333,
+        0.883
+      ],
+      "avg_turns_in_wins": 16.341,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "org_eval_script_team (run_1000) + org_best_ref",
+      "policy": "org_best",
+      "mode": "fair_practice",
+      "variant": "speed",
+      "battles": 100,
+      "wins": 82,
+      "losses": 18,
+      "win_rate": 0.82,
+      "wilson_ci95": [
+        0.73333,
+        0.883
+      ],
+      "avg_turns_in_wins": 15.573,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "org_eval_script_team (run_1000) + org_best_ref",
+      "policy": "org_best",
+      "mode": "fair_practice",
+      "variant": "status",
+      "battles": 100,
+      "wins": 87,
+      "losses": 13,
+      "win_rate": 0.87,
+      "wilson_ci95": [
+        0.7902,
+        0.92243
+      ],
+      "avg_turns_in_wins": 16.023,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "org_eval_script_team (run_1000) + org_best_ref",
+      "policy": "org_best",
+      "mode": "runner_policy_redirect",
+      "variant": "policy (Giratina boss)",
+      "battles": 100,
+      "wins": 30,
+      "losses": 70,
+      "win_rate": 0.3,
+      "wilson_ci95": [
+        0.21895,
+        0.39585
+      ],
+      "avg_turns_in_wins": 14.667,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_default_champion + P0",
+      "policy": "P0",
+      "mode": "fair_practice",
+      "variant": "public",
+      "battles": 100,
+      "wins": 86,
+      "losses": 14,
+      "win_rate": 0.86,
+      "wilson_ci95": [
+        0.77863,
+        0.91474
+      ],
+      "avg_turns_in_wins": 12.814,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_default_champion + P0",
+      "policy": "P0",
+      "mode": "fair_practice",
+      "variant": "offensive",
+      "battles": 100,
+      "wins": 83,
+      "losses": 17,
+      "win_rate": 0.83,
+      "wilson_ci95": [
+        0.74452,
+        0.89106
+      ],
+      "avg_turns_in_wins": 12.867,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_default_champion + P0",
+      "policy": "P0",
+      "mode": "fair_practice",
+      "variant": "defensive",
+      "battles": 100,
+      "wins": 83,
+      "losses": 17,
+      "win_rate": 0.83,
+      "wilson_ci95": [
+        0.74452,
+        0.89106
+      ],
+      "avg_turns_in_wins": 14.241,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_default_champion + P0",
+      "policy": "P0",
+      "mode": "fair_practice",
+      "variant": "speed",
+      "battles": 100,
+      "wins": 89,
+      "losses": 11,
+      "win_rate": 0.89,
+      "wilson_ci95": [
+        0.81369,
+        0.93746
+      ],
+      "avg_turns_in_wins": 13.202,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_default_champion + P0",
+      "policy": "P0",
+      "mode": "fair_practice",
+      "variant": "status",
+      "battles": 100,
+      "wins": 74,
+      "losses": 26,
+      "win_rate": 0.74,
+      "wilson_ci95": [
+        0.64629,
+        0.81595
+      ],
+      "avg_turns_in_wins": 13.068,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_default_champion + P0",
+      "policy": "P0",
+      "mode": "runner_policy_redirect",
+      "variant": "policy (Giratina boss)",
+      "battles": 100,
+      "wins": 86,
+      "losses": 14,
+      "win_rate": 0.86,
+      "wilson_ci95": [
+        0.77863,
+        0.91474
+      ],
+      "avg_turns_in_wins": 12.814,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "public",
+      "battles": 100,
+      "wins": 98,
+      "losses": 2,
+      "win_rate": 0.98,
+      "wilson_ci95": [
+        0.92999,
+        0.9945
+      ],
+      "avg_turns_in_wins": 12.939,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "offensive",
+      "battles": 100,
+      "wins": 100,
+      "losses": 0,
+      "win_rate": 1.0,
+      "wilson_ci95": [
+        0.96301,
+        1.0
+      ],
+      "avg_turns_in_wins": 12.38,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "defensive",
+      "battles": 100,
+      "wins": 98,
+      "losses": 2,
+      "win_rate": 0.98,
+      "wilson_ci95": [
+        0.92999,
+        0.9945
+      ],
+      "avg_turns_in_wins": 13.439,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "speed",
+      "battles": 100,
+      "wins": 97,
+      "losses": 3,
+      "win_rate": 0.97,
+      "wilson_ci95": [
+        0.91548,
+        0.98975
+      ],
+      "avg_turns_in_wins": 12.876,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+      "policy": "P2",
+      "mode": "fair_practice",
+      "variant": "status",
+      "battles": 100,
+      "wins": 99,
+      "losses": 1,
+      "win_rate": 0.99,
+      "wilson_ci95": [
+        0.94551,
+        0.99823
+      ],
+      "avg_turns_in_wins": 13.253,
+      "fallbacks": 0
+    },
+    {
+      "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+      "policy": "P2",
+      "mode": "runner_policy_redirect",
+      "variant": "policy (Giratina boss)",
+      "battles": 100,
+      "wins": 57,
+      "losses": 43,
+      "win_rate": 0.57,
+      "wilson_ci95": [
+        0.47215,
+        0.66267
+      ],
+      "avg_turns_in_wins": 13.421,
+      "fallbacks": 0
+    }
+  ]
+}

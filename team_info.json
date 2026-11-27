@@ -1,0 +1,94 @@
+{
+  "label": "coadapt_P2_high_ko",
+  "team": [
+    {
+      "species": "azurill",
+      "moves": [
+        "body-slam",
+        "surf",
+        "ice-beam",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "slaking",
+      "moves": [
+        "ice-punch",
+        "earthquake",
+        "strength",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-punch",
+        "brick-break",
+        "night-slash",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "marill",
+      "moves": [
+        "aqua-jet",
+        "ice-beam",
+        "surf",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "kadabra",
+      "moves": [
+        "psychic",
+        "energy-ball",
+        "signal-beam",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "heracross",
+      "moves": [
+        "megahorn",
+        "brick-break",
+        "stone-edge",
+        "earthquake"
+      ]
+    }
+  ],
+  "team_sig": "be101730e69e1b95708590719e1d29d5d36e63cb00b40c1d259d05ea77a659ca",
+  "architecture": "slaking",
+  "cost": 40,
+  "policy": "P2",
+  "params": {
+    "threat_mode": "mean",
+    "agg_mix": 0.7,
+    "risk_aversion": 0.1,
+    "ko_opp_reward": 1.8,
+    "ko_own_penalty": 1.35,
+    "opp_hp_weight": 1.0,
+    "own_hp_weight": 0.85,
+    "tempo_weight": 0.14,
+    "priority_weight": 0.12,
+    "drain_weight": 0.45,
+    "recoil_weight": 0.65,
+    "pp_low_penalty": 0.04,
+    "counter_preserve_weight": 0.22,
+    "coverage_weight": 0.12,
+    "endgame_weight": 0.18,
+    "catastrophic_penalty": 0.35,
+    "switch_cost": 0.12,
+    "switch_gain_margin": 0.18,
+    "sacrifice_bonus": 0.2,
+    "switch_hysteresis": 0.28,
+    "lookahead_discount": 0.85,
+    "beam_me": 3,
+    "beam_opp": 2,
+    "node_budget": 36,
+    "adaptive_margin": 0.28,
+    "adaptive_use_two_ply": true
+  },
+  "validation_F": 0.979152,
+  "validation_macro": 0.98512,
+  "validation_public": 0.9875
+}

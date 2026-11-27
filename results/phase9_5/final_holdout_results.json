@@ -1,0 +1,427 @@
+{
+  "finalists": [
+    {
+      "entrant_id": "Frozen_P9_Champion",
+      "team_name": "T0_frozen_p9",
+      "policy_label": "P_A_frozen_p9",
+      "F_robust": {
+        "F_robust": 0.937655,
+        "public_wr": 0.947,
+        "crit_agg": 0.941921,
+        "behavior_mean": 0.920633,
+        "behavior_worst": 0.88095,
+        "behavior_agg": 0.914681,
+        "F_uniform_plausible": 0.939049,
+        "F_nominal_only": 0.927811,
+        "F_additive_heavy": 0.937019
+      },
+      "official_public_1000": {
+        "battles": 1000,
+        "wins": 959,
+        "losses": 41,
+        "win_rate": 0.959,
+        "avg_turns_in_wins": 13.073,
+        "mean_enemy_kos": 6.0,
+        "fallbacks": 0,
+        "ci95": [
+          0.94485,
+          0.96964
+        ]
+      },
+      "exp_public_c3_200": {
+        "battles": 200,
+        "wins": 187,
+        "losses": 13,
+        "win_rate": 0.935,
+        "avg_turns_in_wins": 11.658,
+        "mean_enemy_kos": 5.91,
+        "fallbacks": 0
+      },
+      "canonical_c0_504": {
+        "battles": 504,
+        "wins": 481,
+        "losses": 23,
+        "win_rate": 0.95437,
+        "macro_mean": 0.95437,
+        "q10_roster": 0.83333,
+        "worst_roster": 0.5,
+        "raw_q10_roster": 0.83333,
+        "raw_worst_roster": 0.5,
+        "avg_turns_in_wins": 12.904,
+        "mean_enemy_kos": 5.938,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.98507,
+          "defensive_l6": 0.95312,
+          "ko": 1.0,
+          "mixed": 0.95161,
+          "offensive_l6": 0.95385,
+          "public_l6": 0.9697,
+          "speed_l6": 0.92982,
+          "status_l6": 0.88333
+        },
+        "by_family": {
+          "aggressive": 0.9703,
+          "coverage": 0.95,
+          "high_accuracy": 0.94,
+          "optimized": 0.95238,
+          "strength": 0.95918
+        },
+        "ci95": [
+          0.93245,
+          0.9694
+        ]
+      },
+      "canonical_c3_504": {
+        "battles": 504,
+        "wins": 492,
+        "losses": 12,
+        "win_rate": 0.97619,
+        "macro_mean": 0.97619,
+        "q10_roster": 0.83333,
+        "worst_roster": 0.66667,
+        "raw_q10_roster": 0.83333,
+        "raw_worst_roster": 0.66667,
+        "avg_turns_in_wins": 11.848,
+        "mean_enemy_kos": 5.964,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.98507,
+          "defensive_l6": 0.98438,
+          "ko": 0.98413,
+          "mixed": 0.98387,
+          "offensive_l6": 0.95385,
+          "public_l6": 0.9697,
+          "speed_l6": 1.0,
+          "status_l6": 0.95
+        },
+        "by_family": {
+          "aggressive": 0.9703,
+          "coverage": 0.96,
+          "high_accuracy": 1.0,
+          "optimized": 0.99048,
+          "strength": 0.95918
+        },
+        "ci95": [
+          0.95885,
+          0.98633
+        ]
+      },
+      "canonical_other_scenarios": {
+        "C1": {
+          "macro_mean": 0.9881,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C2": {
+          "macro_mean": 0.95238,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C4": {
+          "macro_mean": 0.95238,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C5": {
+          "macro_mean": 0.98214,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        }
+      },
+      "adversarial_behaviors_c3_168": {
+        "B3_crit_aware": 0.88095,
+        "B6_defensive_switch": 0.95833,
+        "B8_bounded_two_ply": 0.92262
+      }
+    },
+    {
+      "entrant_id": "T23_azurill_to_ralts+P9_frozen",
+      "team_name": "T23_azurill_to_ralts",
+      "policy_label": "P_A_frozen_p9",
+      "F_robust": {
+        "F_robust": 0.941953,
+        "public_wr": 0.9675,
+        "crit_agg": 0.939122,
+        "behavior_mean": 0.90873,
+        "behavior_worst": 0.90476,
+        "behavior_agg": 0.908134,
+        "F_uniform_plausible": 0.942353,
+        "F_nominal_only": 0.938488,
+        "F_additive_heavy": 0.941436
+      },
+      "official_public_1000": {
+        "battles": 1000,
+        "wins": 965,
+        "losses": 35,
+        "win_rate": 0.965,
+        "avg_turns_in_wins": 12.72,
+        "mean_enemy_kos": 6.0,
+        "fallbacks": 0,
+        "ci95": [
+          0.95171,
+          0.97473
+        ]
+      },
+      "exp_public_c3_200": {
+        "battles": 200,
+        "wins": 194,
+        "losses": 6,
+        "win_rate": 0.97,
+        "avg_turns_in_wins": 11.593,
+        "mean_enemy_kos": 5.955,
+        "fallbacks": 0
+      },
+      "canonical_c0_504": {
+        "battles": 504,
+        "wins": 483,
+        "losses": 21,
+        "win_rate": 0.95833,
+        "macro_mean": 0.95833,
+        "q10_roster": 0.83333,
+        "worst_roster": 0.66667,
+        "raw_q10_roster": 0.83333,
+        "raw_worst_roster": 0.66667,
+        "avg_turns_in_wins": 12.501,
+        "mean_enemy_kos": 5.942,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.9403,
+          "defensive_l6": 0.95312,
+          "ko": 1.0,
+          "mixed": 0.93548,
+          "offensive_l6": 0.98462,
+          "public_l6": 0.98485,
+          "speed_l6": 0.92982,
+          "status_l6": 0.93333
+        },
+        "by_family": {
+          "aggressive": 0.9703,
+          "coverage": 0.94,
+          "high_accuracy": 0.96,
+          "optimized": 0.97143,
+          "strength": 0.94898
+        },
+        "ci95": [
+          0.93714,
+          0.97259
+        ]
+      },
+      "canonical_c3_504": {
+        "battles": 504,
+        "wins": 489,
+        "losses": 15,
+        "win_rate": 0.97024,
+        "macro_mean": 0.97024,
+        "q10_roster": 0.83333,
+        "worst_roster": 0.66667,
+        "raw_q10_roster": 0.83333,
+        "raw_worst_roster": 0.66667,
+        "avg_turns_in_wins": 11.524,
+        "mean_enemy_kos": 5.948,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.97015,
+          "defensive_l6": 0.95312,
+          "ko": 0.98413,
+          "mixed": 0.96774,
+          "offensive_l6": 0.95385,
+          "public_l6": 0.95455,
+          "speed_l6": 1.0,
+          "status_l6": 0.98333
+        },
+        "by_family": {
+          "aggressive": 0.94059,
+          "coverage": 0.98,
+          "high_accuracy": 0.97,
+          "optimized": 0.98095,
+          "strength": 0.97959
+        },
+        "ci95": [
+          0.95148,
+          0.98188
+        ]
+      },
+      "canonical_other_scenarios": {
+        "C1": {
+          "macro_mean": 0.97024,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C2": {
+          "macro_mean": 0.95238,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C4": {
+          "macro_mean": 0.95238,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C5": {
+          "macro_mean": 0.97619,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        }
+      },
+      "adversarial_behaviors_c3_168": {
+        "B3_crit_aware": 0.90476,
+        "B6_defensive_switch": 0.90476,
+        "B8_bounded_two_ply": 0.91667
+      }
+    },
+    {
+      "entrant_id": "T02_weavile_shadow_claw+P9_frozen",
+      "team_name": "T02_weavile_shadow_claw",
+      "policy_label": "P_A_frozen_p9",
+      "F_robust": {
+        "F_robust": 0.926842,
+        "public_wr": 0.9445,
+        "crit_agg": 0.920122,
+        "behavior_mean": 0.91865,
+        "behavior_worst": 0.88095,
+        "behavior_agg": 0.912995,
+        "F_uniform_plausible": 0.924418,
+        "F_nominal_only": 0.925846,
+        "F_additive_heavy": 0.922203
+      },
+      "official_public_1000": {
+        "battles": 1000,
+        "wins": 959,
+        "losses": 41,
+        "win_rate": 0.959,
+        "avg_turns_in_wins": 13.073,
+        "mean_enemy_kos": 6.0,
+        "fallbacks": 0,
+        "ci95": [
+          0.94485,
+          0.96964
+        ]
+      },
+      "exp_public_c3_200": {
+        "battles": 200,
+        "wins": 186,
+        "losses": 14,
+        "win_rate": 0.93,
+        "avg_turns_in_wins": 12.081,
+        "mean_enemy_kos": 5.895,
+        "fallbacks": 0
+      },
+      "canonical_c0_504": {
+        "battles": 504,
+        "wins": 480,
+        "losses": 24,
+        "win_rate": 0.95238,
+        "macro_mean": 0.95238,
+        "q10_roster": 0.83333,
+        "worst_roster": 0.5,
+        "raw_q10_roster": 0.83333,
+        "raw_worst_roster": 0.5,
+        "avg_turns_in_wins": 12.927,
+        "mean_enemy_kos": 5.937,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.98507,
+          "defensive_l6": 0.95312,
+          "ko": 1.0,
+          "mixed": 0.96774,
+          "offensive_l6": 0.95385,
+          "public_l6": 0.95455,
+          "speed_l6": 0.92982,
+          "status_l6": 0.86667
+        },
+        "by_family": {
+          "aggressive": 0.9703,
+          "coverage": 0.94,
+          "high_accuracy": 0.94,
+          "optimized": 0.95238,
+          "strength": 0.95918
+        },
+        "ci95": [
+          0.93012,
+          0.96779
+        ]
+      },
+      "canonical_c3_504": {
+        "battles": 504,
+        "wins": 491,
+        "losses": 13,
+        "win_rate": 0.97421,
+        "macro_mean": 0.97421,
+        "q10_roster": 0.83333,
+        "worst_roster": 0.66667,
+        "raw_q10_roster": 0.83333,
+        "raw_worst_roster": 0.66667,
+        "avg_turns_in_wins": 11.874,
+        "mean_enemy_kos": 5.962,
+        "fallbacks": 0,
+        "rosters_covered": 84,
+        "by_behavior": {
+          "accuracy": 0.98507,
+          "defensive_l6": 0.98438,
+          "ko": 0.98413,
+          "mixed": 0.98387,
+          "offensive_l6": 0.93846,
+          "public_l6": 0.9697,
+          "speed_l6": 1.0,
+          "status_l6": 0.95
+        },
+        "by_family": {
+          "aggressive": 0.9703,
+          "coverage": 0.96,
+          "high_accuracy": 1.0,
+          "optimized": 0.99048,
+          "strength": 0.94898
+        },
+        "ci95": [
+          0.95637,
+          0.98487
+        ]
+      },
+      "canonical_other_scenarios": {
+        "C1": {
+          "macro_mean": 0.9881,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C2": {
+          "macro_mean": 0.94048,
+          "q10": 0.5,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C4": {
+          "macro_mean": 0.94048,
+          "q10": 0.5,
+          "worst": 0.5,
+          "battles": 168
+        },
+        "C5": {
+          "macro_mean": 0.98214,
+          "q10": 1.0,
+          "worst": 0.5,
+          "battles": 168
+        }
+      },
+      "adversarial_behaviors_c3_168": {
+        "B3_crit_aware": 0.88095,
+        "B6_defensive_switch": 0.95833,
+        "B8_bounded_two_ply": 0.91667
+      }
+    }
+  ]
+}

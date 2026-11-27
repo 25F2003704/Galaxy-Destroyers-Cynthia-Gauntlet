@@ -1,0 +1,9 @@
+stress_category,battles,wins,losses,win_rate,wilson_lo,wilson_hi,avg_win_turns,mean_enemy_kos,fallbacks
+adv_garchomp_spiritomb_lucario_core,300,278,22,0.92667,0.89147,0.95108,12.69,5.903,0
+adv_bulky_water_wall,300,276,24,0.92,0.88373,0.94565,12.99,5.9,0
+adv_high_acc_mixed_coverage,300,289,11,0.96333,0.93555,0.9794,12.62,5.96,0
+adv_priority_speed_rush,300,264,36,0.88,0.83834,0.91205,12.57,5.84,0
+adv_aggressive_ko_hunter,300,276,24,0.92,0.88373,0.94565,12.67,5.887,0
+adv_defensive_l6_switcher,300,264,36,0.88,0.83834,0.91205,13.13,5.82,0
+adv_status_l6_attrition,300,273,27,0.91,0.87222,0.93741,12.9,5.893,0
+adv_counter_pick_movesets,300,280,20,0.93333,0.89928,0.95643,12.6,5.907,0

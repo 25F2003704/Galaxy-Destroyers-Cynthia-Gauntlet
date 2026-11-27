@@ -1,0 +1,17 @@
+metric,value,detail
+diagnostic_total,1680,"wins=1629, losses=51, win_rate=0.9696"
+crit_against_rate_in_losses_vs_wins,0.9216,loss_crit_per_battle=0.922 vs win=0.461
+early_slaking_first_faint,0,losses_first_faint_slaking=0/51 vs wins=0/1629
+endgame_losses_turn_ge_14,49,49/51 losses occurred at turn >= 14
+mean_damage_dealt_per_battle_by_species,1185.5,slaking:582.5; weavile:260.1; heracross:193.0; kadabra:131.9; azurill:14.7; marill:3.2
+opp_surviving_in_losses,21,garchomp:21; porygon-z:11; milotic:7; roserade:7; spiritomb:6; lucario:4; gastrodon:4; togekiss:2; glaceon:1
+opp_closer_in_losses,19,garchomp:19; porygon-z:8; milotic:6; roserade:5; lucario:4; gastrodon:4; spiritomb:2; togekiss:2; glaceon:1
+own_faints_by_species_in_losses,306,azurill:51; slaking:51; heracross:51; weavile:51; kadabra:51; marill:51
+own_faints_by_species_in_wins,4605,azurill:1629; slaking:1165; heracross:746; kadabra:523; weavile:486; marill:56
+move_usage_counts_top12,19391,slaking:ice-punch:3268; slaking:strength:2616; slaking:earthquake:2416; weavile:ice-punch:2028; heracross:brick-break:1357; heracross:megahorn:1350; kadabra:psychic:1258; slaking:brick-break:1250; weavile:brick-break:769; kadabra:energy-ball:654; azurill:body-slam:531; weavile:night-slash:489
+move_usage_counts_bottom12,2,kadabra:signal-beam:0; kadabra:shadow-ball:0; marill:brick-break:13; marill:surf:23; azurill:iron-tail:32; marill:ice-beam:43; azurill:ice-beam:166; heracross:earthquake:192; marill:aqua-jet:201; weavile:iron-tail:232; azurill:surf:239; heracross:stone-edge:264
+accuracy_misses_player,306,heracross:megahorn:185/1350; weavile:iron-tail:63/232; heracross:stone-edge:52/264; azurill:iron-tail:6/32
+cf_weavile_aerial_ace_no_irontail,1.0,"paired=251, recovered=1/51, broken_in_200=0/200, ipw_1680_net=+1.0"
+cf_slaking_lead,-94.3,"paired=251, recovered=36/51, broken_in_200=16/200, ipw_1680_net=-94.3"
+cf_weavile_lead,-159.6,"paired=251, recovered=44/51, broken_in_200=25/200, ipw_1680_net=-159.6"
+cf_p3_tactical,-194.1,"paired=251, recovered=34/51, broken_in_200=28/200, ipw_1680_net=-194.1"

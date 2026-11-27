@@ -1,0 +1,5 @@
+elite_rank,team_sig,team_species,stage_c_F,losses_in_84,top_surviving_opp_species,top_closer_opp_species,hardest_behaviors,own_first_faints_in_losses
+1,50ea1e3dba16b15005bee46de9d3fc7d9d4b97a46d460d3c4b24c3a7bf988677,azurill|slaking|weavile|swinub|kadabra|gallade,0.943324,1,garchomp:1,garchomp:1,public_l6:1,azurill:1
+2,4e3f77549271eabc29d6b8c794e9133b88bccc89ddbf7f6fa15d37830235cdb0,shedinja|slaking|gallade|weavile|kadabra|feebas,0.938467,3,roserade:1; porygon-z:1; garchomp:1,roserade:1; porygon-z:1; garchomp:1,speed_l6:2; defensive_l6:1,shedinja:3
+3,a7e0161a6412875f6928e55d2d28d9f2b6b9dc994ffdff2e667f7193b42c1b46,azurill|slaking|weavile|marill|kadabra|gallade,0.934824,1,garchomp:1,garchomp:1,public_l6:1,azurill:1
+4,a1e5ef369241908a4eced6a99224cdd50fd9e0d0a69b711856ec2de6d76073a9,azurill|slaking|weavile|zubat|kadabra|gallade,0.934824,1,togekiss:1,togekiss:1,status_l6:1,azurill:1

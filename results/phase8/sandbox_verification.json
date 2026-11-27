@@ -1,0 +1,44 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "policy_file": "results/phase8/champion_policy.py",
+  "policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+  "policy_mode": "P2",
+  "size_bytes": 24614,
+  "under_25kb": true,
+  "ast_violations": [],
+  "has_choose_move": true,
+  "edge_cases_legal_no_fallback": true,
+  "live_sandbox_battles": 50,
+  "by_variant": {
+    "public": {
+      "battles": 10,
+      "wins": 10
+    },
+    "offensive": {
+      "battles": 10,
+      "wins": 10
+    },
+    "defensive": {
+      "battles": 10,
+      "wins": 8
+    },
+    "speed": {
+      "battles": 10,
+      "wins": 10
+    },
+    "status": {
+      "battles": 10,
+      "wins": 9
+    }
+  },
+  "fallbacks": 0,
+  "parity_decisions": 827,
+  "parity_matches": 827,
+  "parity_rate": 1.0,
+  "cold_turn1_ms": 0.747,
+  "steady_mean_ms": 0.599,
+  "steady_p95_ms": 0.961,
+  "steady_max_ms": 6.09,
+  "inproc_mean_ms": 0.2475,
+  "sandbox_bps": 27.63
+}

@@ -1,0 +1,198 @@
+{
+  "phase": "9.6",
+  "selected_finalist": "A_azurill",
+  "selection_reason": "Predeclared gate outcome -> Selected A (Azurill): delta_F_robust=-0.00188 (95% CI [-0.00699, +0.00212], P(B>A)=0.1446), public_2000 delta=+0.00700 (95% CI [+0.00000, +0.01400]), gates=(cond1_rob=False, cond2_pub_nonreg=True, cond3_bonus=True).",
+  "predeclared_selection_spec": {
+    "primary_objective": "F_robust = 0.34*P_pub + 0.44*sum(w_s * C_s for s in C0..C4) + 0.22*(0.85*B_mean + 0.15*B_worst)",
+    "canonical_c_formula": "C_s = 0.85*macro_mean + 0.10*q10_roster + 0.05*worst_roster",
+    "primary_crit_weights": {
+      "C0": 0.15,
+      "C1": 0.2,
+      "C2": 0.2,
+      "C3": 0.3,
+      "C4": 0.15
+    },
+    "alt_crit_weights": {
+      "uniform_plausible": {
+        "C1": 0.25,
+        "C2": 0.25,
+        "C3": 0.25,
+        "C4": 0.25
+      },
+      "nominal_only": {
+        "C0": 1.0
+      },
+      "additive_heavy": {
+        "C2": 0.2,
+        "C3": 0.5,
+        "C4": 0.3
+      }
+    },
+    "adversarial_behaviors_in_B": [
+      "B6_defensive_switch",
+      "B3_crit_aware",
+      "B5_priority_ambush",
+      "B8_bounded_two_ply"
+    ],
+    "selection_rule": "Select B (Ralts) iff: (1) delta_F_robust = F_robust(B) - F_robust(A) >= +0.0020 AND P_roster_pub_boot(F_robust(B) > F_robust(A)) >= 0.95 (paired 95% CI lower bound > 0); (2) no material official public regression: delta_P_pub >= -0.005 AND paired 95% CI lower bound >= -0.015; (3) bonus eligibility verified vs P0. Otherwise retain safer historical champion A (Azurill)."
+  },
+  "statistical_summary": {
+    "F_robust_A": 0.945,
+    "F_robust_B": 0.943122,
+    "delta_F_robust_B_minus_A": -0.001878,
+    "ci95_F_robust_delta": [
+      -0.006994,
+      0.002122
+    ],
+    "se_F_robust_delta": 0.002329,
+    "P_F_robust_B_gt_A": 0.1446,
+    "alt_weightings": {
+      "uniform_plausible": {
+        "delta": -0.000814,
+        "F_A": 0.944026,
+        "F_B": 0.943212,
+        "ci95": [
+          -0.006524,
+          0.003221
+        ]
+      },
+      "nominal_only": {
+        "delta": -0.003073,
+        "F_A": 0.948219,
+        "F_B": 0.945146,
+        "ci95": [
+          -0.008274,
+          0.001668
+        ]
+      },
+      "additive_heavy": {
+        "delta": -0.001956,
+        "F_A": 0.943964,
+        "F_B": 0.942008,
+        "ci95": [
+          -0.007297,
+          0.002164
+        ]
+      }
+    },
+    "F_components_A": {
+      "F_robust": 0.945,
+      "public_wr": 0.962,
+      "crit_agg": 0.943675,
+      "behavior_mean": 0.923611,
+      "behavior_worst": 0.90873,
+      "behavior_agg": 0.921379,
+      "F_uniform_plausible": 0.944026,
+      "F_nominal_only": 0.948219,
+      "F_additive_heavy": 0.943964
+    },
+    "F_components_B": {
+      "F_robust": 0.943122,
+      "public_wr": 0.969,
+      "crit_agg": 0.946372,
+      "behavior_mean": 0.900794,
+      "behavior_worst": 0.873016,
+      "behavior_agg": 0.896627,
+      "F_uniform_plausible": 0.943212,
+      "F_nominal_only": 0.945146,
+      "F_additive_heavy": 0.942008
+    }
+  },
+  "task1_verification": {
+    "finalist_A_sha256": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c",
+    "finalist_B_sha256": "a14b9bc6ef9c282971a065bded1cb24ef2a260749d74e3635a9f491ba1d53c87",
+    "policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+    "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+    "private_variants_accessed": false
+  },
+  "final_submission_files": {
+    "final_team.json": {
+      "path": "results/phase9_6/final_team.json",
+      "sha256": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c",
+      "bytes": 2007
+    },
+    "final_policy.py": {
+      "path": "results/phase9_6/final_policy.py",
+      "sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+      "bytes": 24614,
+      "byte_identical_to_phase9": true
+    }
+  },
+  "sandbox_verification": {
+    "phase9_5_parity_audit_explanation": "Phase 9.5 recorded 323 compared decisions across 300 sandbox battles because src/phase9_5_stage_def.py explicitly sampled parity only on the first 20 battles (check_parity = bi < 20 -> 323 turns matched 323/323), while running all 300 battles and 4,826 turns through sandbox_fn. Phase 9.6 eliminates sampling with 100% coverage.",
+    "selected_finalist": "A_azurill",
+    "team_legal": true,
+    "team_errors": [],
+    "team_cost": 40,
+    "policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+    "policy_byte_identical_to_phase9": true,
+    "policy_size_bytes": 24614,
+    "official_policy_check": {
+      "valid": true,
+      "errors": [],
+      "latencies_ms": [
+        123.77,
+        0.47,
+        0.28
+      ],
+      "max_latency_ms": 123.77
+    },
+    "true_cold_start_ms_5_spawns": [
+      91.77,
+      89.46,
+      87.32,
+      94.05,
+      79.89
+    ],
+    "mean_cold_start_ms": 88.5,
+    "clean_directory_portability": {
+      "clean_dir_exit_code": 0,
+      "clean_dir_check_json": {
+        "valid": true,
+        "errors": [],
+        "latencies_ms": [
+          137.15,
+          0.4,
+          0.2
+        ],
+        "max_latency_ms": 137.15
+      }
+    },
+    "live_sandbox_battles": 120,
+    "live_sandbox_wins": 115,
+    "live_sandbox_win_rate": 0.9583,
+    "battle_level_parity_matched": 120,
+    "battle_level_parity_total": 120,
+    "turn_decisions_timed": 1989,
+    "turn_level_parity_matched": 1989,
+    "turn_level_parity_total": 1989,
+    "complete_100pct_turn_coverage": true,
+    "illegal_actions": 0,
+    "timeouts_ge_1000ms": 0,
+    "exceptions": 0,
+    "fallbacks": 0,
+    "steady_state_mean_ms": 0.606,
+    "steady_state_p95_ms": 0.905,
+    "steady_state_max_ms": 73.058
+  },
+  "budget": {
+    "invocations": 29640,
+    "limit": 30000,
+    "cache_hits": 59040,
+    "elapsed_seconds": 168.65951371192932,
+    "by_category": {
+      "t2_pub_2000": 4000,
+      "t2_c0_2520": 5040,
+      "t2_c3_2520": 5040,
+      "t2_c1_1008": 2016,
+      "t2_c2_1008": 2016,
+      "t2_c4_1008": 2016,
+      "t2_adv_1008": 2016,
+      "opt_c5_1008": 2016,
+      "t4_p0_pub": 2000,
+      "t4_p0_c0": 1680,
+      "t4_p0_c3": 1680,
+      "t5_sandbox_120": 120
+    }
+  }
+}

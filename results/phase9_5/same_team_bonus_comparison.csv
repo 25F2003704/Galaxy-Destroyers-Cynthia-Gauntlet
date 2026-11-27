@@ -1,0 +1,4 @@
+entrant_id,team_name,policy_label,custom_pub_1000,p0_pub_1000,pub_delta,custom_can_c0_504,p0_can_c0_504,can_c0_delta,custom_can_c3_504,p0_can_c3_504,can_c3_delta,mc100_p_custom_gt_p0,mc100_mean_custom_wr,mc100_mean_p0_wr,mc100_mean_delta,effective_score_1_10x_if_eligible,effective_score_plus10pp_if_eligible
+Frozen_P9_Champion,T0_frozen_p9,P_A_frozen_p9,0.959,0.814,0.145,0.95437,0.81349,0.14088,0.97619,0.81349,0.1627,0.9999,0.96298,0.81369,0.14929,1.05928,1.0
+T23_azurill_to_ralts+P9_frozen,T23_azurill_to_ralts,P_A_frozen_p9,0.965,0.868,0.097,0.95833,0.84127,0.11706,0.97024,0.8254,0.14484,0.9986,0.96475,0.84519,0.11957,1.06123,1.0
+T02_weavile_shadow_claw+P9_frozen,T02_weavile_shadow_claw,P_A_frozen_p9,0.959,0.814,0.145,0.95238,0.81349,0.13889,0.97421,0.81349,0.16072,0.9997,0.96169,0.81346,0.14823,1.05786,1.0

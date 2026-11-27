@@ -1,0 +1,19 @@
+split,label,policy,objective_J,canonical_macro,canonical_q10,canonical_worst,canonical_avg_win_turns,public_win_rate,public_avg_win_turns,fallbacks
+holdout_untouched,P0_updated_baseline,P0,0.4401,0.55729,0.25,0.0,13.681,0.365,13.432,0
+holdout_untouched,P1_adapted_v2,P1,0.52146,0.64137,0.33125,0.0625,13.449,0.5925,13.283,0
+holdout_untouched,org_best_ref,org_best,0.59375,0.71429,0.4375,0.0625,13.379,0.68,13.658,0
+holdout_untouched,phase7_best (P2_mean_threat),P2,0.60886,0.73586,0.375,0.1875,12.88,0.595,12.618,0
+holdout_untouched,P2_calibrated_greedy,P2,0.60781,0.73438,0.375,0.1875,12.894,0.59,12.631,0
+validation,P2_mean_threat,P2,0.57569,0.69147,0.41667,0.08333,12.809,0.62083,12.658,0
+validation,P2_default,P2,0.5632,0.68551,0.33333,0.16667,12.81,0.60833,12.637,0
+validation,P2_low_switch,P2,0.5632,0.68551,0.33333,0.16667,12.81,0.60833,12.637,0
+validation,P2_rand_08,P2,0.55764,0.68948,0.33333,0.08333,12.797,0.60417,12.621,0
+train_screen_8teams,P2,P2,0.49375,0.61607,0.25,0.125,13.058,0.52187,12.772,0
+train_screen_8teams,org_best,org_best,0.44792,0.56845,0.25,0.0,13.5,0.52812,13.467,0
+train_screen_8teams,P3,P3,0.44166,0.56845,0.1875,0.0625,14.406,0.55312,13.847,0
+train_screen_8teams,P1,P1,0.43125,0.5625,0.1875,0.0,13.558,0.5375,13.32,0
+train_screen_8teams,P6,P6,0.40854,0.54613,0.13125,0.0,13.719,0.48125,12.948,0
+train_screen_8teams,P4,P4,0.36563,0.48661,0.125,0.0,14.645,0.38438,14.276,0
+train_screen_8teams,org_example,org_example,0.32417,0.46131,0.00625,0.0,13.345,0.42188,13.807,0
+train_screen_8teams,P5,P5,0.32104,0.45685,0.00625,0.0,14.218,0.30625,13.755,0
+train_screen_8teams,P0,P0,0.31771,0.43601,0.0625,0.0,13.983,0.28437,13.451,0

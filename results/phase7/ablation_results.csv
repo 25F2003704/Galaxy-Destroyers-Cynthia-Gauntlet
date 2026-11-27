@@ -1,0 +1,12 @@
+ablation_label,policy,objective_J,canonical_macro,canonical_q10,canonical_worst,public_win_rate,avg_win_turns,fallbacks
+P3_risk_adjusted_base,P3,0.52708,0.66369,0.25,0.125,0.5375,14.507,0
+P3_threat_worst_case,P3,0.53542,0.67559,0.25,0.125,0.56875,14.357,0
+P3_threat_mean,P3,0.53334,0.67262,0.25,0.125,0.50625,14.717,0
+P3_threat_upper_q85,P3,0.54792,0.69345,0.25,0.125,0.50625,14.425,0
+P3_no_priority,P3,0.52708,0.66369,0.25,0.125,0.53125,14.511,0
+P3_no_counter_preserve,P3,0.52083,0.67262,0.25,0.0,0.49375,14.527,0
+P3_no_pp_penalty,P3,0.52708,0.66369,0.25,0.125,0.5375,14.507,0
+P3_no_cycle_guard,P3,0.52708,0.66369,0.25,0.125,0.5375,14.489,0
+P6_2ply_base,P6,0.50833,0.65476,0.25,0.0,0.55625,13.659,0
+P6_1ply_only,P6,0.46708,0.62797,0.1375,0.0,0.4875,14.806,0
+P6_risk_neutral,P6,0.51042,0.65774,0.25,0.0,0.5625,13.661,0

@@ -1,0 +1,7 @@
+architecture,evaluated_stage_c,best_F,mean_F,best_canonical_macro,best_public_wr,best_team_species
+slaking,141,0.945143,0.865956,0.97619,0.975,azurill|slaking|weavile|marill|kadabra|heracross
+three_carry,32,0.579217,0.245855,0.71429,0.525,weavile|starmie|gengar|primeape|swinub|pichu
+four_combat,12,0.560391,0.171012,0.55952,0.725,shelgon|sneasel|weavile|togepi|kadabra|gallade
+five_combat,14,0.525787,0.248452,0.61905,0.525,sceptile|weavile|kadabra|froslass|dugtrio|ralts
+balanced,12,0.423785,0.202027,0.45238,0.5,shedinja|sneasel|gallade|kadabra|weavile|ralts
+defensive_pivot,1,0.088644,0.088644,0.14286,0.025,vigoroth|azumarill|ludicolo|arcanine|drowzee|shellos

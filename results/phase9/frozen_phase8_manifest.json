@@ -1,0 +1,123 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "policy_hash_verified": true,
+  "expected_champion_policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+  "frozen_team": [
+    {
+      "species": "azurill",
+      "moves": [
+        "body-slam",
+        "surf",
+        "ice-beam",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "slaking",
+      "moves": [
+        "ice-punch",
+        "earthquake",
+        "strength",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-punch",
+        "brick-break",
+        "night-slash",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "marill",
+      "moves": [
+        "aqua-jet",
+        "ice-beam",
+        "surf",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "kadabra",
+      "moves": [
+        "psychic",
+        "energy-ball",
+        "signal-beam",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "heracross",
+      "moves": [
+        "megahorn",
+        "brick-break",
+        "stone-edge",
+        "earthquake"
+      ]
+    }
+  ],
+  "frozen_team_cost": 40,
+  "frozen_policy": "P2",
+  "frozen_policy_params": {
+    "threat_mode": "mean",
+    "agg_mix": 0.7,
+    "risk_aversion": 0.1,
+    "ko_opp_reward": 1.8,
+    "ko_own_penalty": 1.35,
+    "opp_hp_weight": 1.0,
+    "own_hp_weight": 0.85,
+    "tempo_weight": 0.14,
+    "priority_weight": 0.12,
+    "drain_weight": 0.45,
+    "recoil_weight": 0.65,
+    "pp_low_penalty": 0.04,
+    "counter_preserve_weight": 0.22,
+    "coverage_weight": 0.12,
+    "endgame_weight": 0.18,
+    "catastrophic_penalty": 0.35,
+    "switch_cost": 0.12,
+    "switch_gain_margin": 0.18,
+    "sacrifice_bonus": 0.2,
+    "switch_hysteresis": 0.28,
+    "lookahead_discount": 0.85,
+    "beam_me": 3,
+    "beam_opp": 2,
+    "node_budget": 36,
+    "adaptive_margin": 0.28,
+    "adaptive_use_two_ply": true
+  },
+  "files": {
+    "champion_team.json": {
+      "source_path": "results/phase8/champion_team.json",
+      "frozen_copy_path": "results/phase9/frozen/champion_team.json",
+      "size_bytes": 2007,
+      "sha256": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c"
+    },
+    "champion_policy.py": {
+      "source_path": "results/phase8/champion_policy.py",
+      "frozen_copy_path": "results/phase9/frozen/champion_policy.py",
+      "size_bytes": 24614,
+      "sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea"
+    },
+    "champion_default_team.json": {
+      "source_path": "results/phase8/champion_default_team.json",
+      "frozen_copy_path": "results/phase9/frozen/champion_default_team.json",
+      "size_bytes": 1211,
+      "sha256": "856e3821195873e343b6b789205252500d1c6d06e07eec6742e3696cc96fd948"
+    },
+    "champion_metrics.json": {
+      "source_path": "results/phase8/champion_metrics.json",
+      "frozen_copy_path": "results/phase9/frozen/champion_metrics.json",
+      "size_bytes": 7518,
+      "sha256": "efd802ba98ff507769072e385dfce2539f6770d3b9b572c358b5ec05b3d910c7"
+    },
+    "final_holdout_results.json": {
+      "source_path": "results/phase8/final_holdout_results.json",
+      "frozen_copy_path": "results/phase9/frozen/final_holdout_results.json",
+      "size_bytes": 23321,
+      "sha256": "3ae43551db22e2e869b14c15eae0b4349b12a769403fae086675620f42c32ecc"
+    }
+  }
+}

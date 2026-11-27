@@ -1,0 +1,23 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "permitted_imports_only": [
+    "base64",
+    "math",
+    "zlib"
+  ],
+  "no_ml_or_workspace_imports": true,
+  "forbidden_refs_found": [],
+  "check_cli_exit_code": 0,
+  "check_cli_stdout": "{\n  \"valid\": true,\n  \"errors\": [],\n  \"latencies_ms\": [\n    132.53,\n    0.5,\n    0.23\n  ],\n  \"max_latency_ms\": 132.53\n}",
+  "isolated_temp_dir_exit_code": 0,
+  "isolated_temp_dir_result": {
+    "legal": true,
+    "errors": [],
+    "cost": 40,
+    "ast_violations": [],
+    "isolated_battles": 10,
+    "wins": 10,
+    "fallbacks": 0
+  },
+  "isolated_temp_dir_stderr": ""
+}

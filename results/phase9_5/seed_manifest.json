@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "phase": "9.5",
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "sealed_excluded_ranges": {
+    "phase3": "80000..135999",
+    "phase4": "410001..1801175",
+    "phase6": "600101..1000199",
+    "phase7": "2000000..2720999",
+    "phase8": "3000000..3729999",
+    "phase9": "4000000..4999999"
+  },
+  "phase9_5_disjoint_blocks": {
+    "crit_verification": {
+      "start": 5000000,
+      "end": 5009999
+    },
+    "reproduction_canonical": {
+      "start": 5100000,
+      "end": 5109999
+    },
+    "reproduction_public": {
+      "start": 5110000,
+      "end": 5119999
+    },
+    "canonical_train_bank_gen_seed": 5200001,
+    "canonical_train_battle_seeds": {
+      "start": 5210000,
+      "end": 5299999
+    },
+    "canonical_valid_bank_gen_seed": 5300003,
+    "canonical_valid_battle_seeds": {
+      "start": 5310000,
+      "end": 5399999
+    },
+    "canonical_holdout_bank_gen_seed": 5400007,
+    "canonical_holdout_battle_seeds": {
+      "start": 5410000,
+      "end": 5499999,
+      "sealed_until_final": true
+    },
+    "public_valid_seeds": {
+      "start": 5500000,
+      "end": 5509999
+    },
+    "public_holdout_seeds": {
+      "start": 5510000,
+      "end": 5519999,
+      "sealed_until_final": true
+    },
+    "sandbox_reliability_seeds": {
+      "start": 5600000,
+      "end": 5609999
+    }
+  },
+  "verification": {
+    "disjoint_verified": true,
+    "overlaps": [],
+    "phase9_5_range": "5000000..5609999"
+  }
+}

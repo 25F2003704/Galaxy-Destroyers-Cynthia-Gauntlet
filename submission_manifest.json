@@ -1,0 +1,171 @@
+{
+  "phase": "10.2",
+  "selected_finalist": "A_azurill",
+  "selection_reason": "Predeclared gate outcome -> Selected A (Azurill): delta_F_robust=-0.00188 (95% CI [-0.00699, +0.00212], P(B>A)=0.1446), public_2000 delta=+0.00700 (95% CI [+0.00000, +0.01400]), gates=(cond1_rob=False, cond2_pub_nonreg=True, cond3_bonus=True).",
+  "engine_version": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "submission_artifacts": {
+    "official_team_json": {
+      "path": "team.json",
+      "sha256": "d3ee7023ca0a28a41d2d45f69913ef3c1f638c331fef16f96c7d27de734845b6",
+      "bytes": 956,
+      "schema": "official_6_element_list",
+      "total_cost": 40
+    },
+    "official_policy_py": {
+      "path": "policy.py",
+      "sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+      "bytes": 24614,
+      "byte_identical_to_phase9": true
+    },
+    "supplementary_team_info_json": {
+      "path": "team_info.json",
+      "sha256": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c",
+      "bytes": 2007,
+      "schema": "historical_champion_metadata_wrapper",
+      "note": "Historical frozen Phase 9/9.6/10 champion artifact renamed to team_info.json during Phase 10.2 so team.json directly matches official simulator runner.parse_team() list format."
+    },
+    "historical_champion_artifact_sha256": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c",
+    "semantic_team_equivalence": true,
+    "official_validator_status": {
+      "team_json_parse_team_len": 6,
+      "team_info_json_parse_team_len": 0,
+      "validate_team_ok": true,
+      "calculate_team_cost": 40,
+      "policy_check_valid": true,
+      "serialization_equivalence_100_public_battles": {
+        "status": "PASS",
+        "seeds": "8100000..8100099",
+        "wins_both": "97/100",
+        "fallbacks_both": 0,
+        "damage_events_verified": 1870,
+        "crit_events_verified": 123,
+        "full_battle_log_sha256_matches": "100/100"
+      }
+    },
+    "dataset_compatibility_status": {
+      "severity": "GREEN",
+      "learnsets_original_rows": 29451,
+      "learnsets_filtered_rows": 10001,
+      "removed_unsupported_rows": 19450,
+      "supported_species_move_changes": 0,
+      "other_csvs_byte_identical": true,
+      "eligible_species_unchanged": 443,
+      "all_24_champion_moves_legal": true,
+      "canonical_9_supported_changes": 0,
+      "smoke_test_100_public_battles": {
+        "status": "PASS",
+        "seeds": "0..99",
+        "wins_both": "99/100",
+        "fallbacks_both": 0,
+        "full_battle_log_sha256_matches": "100/100"
+      }
+    }
+  },
+  "final_benchmark_4x1000": {
+    "common_seeds": "7000000..7000999",
+    "public_custom_policy": "964/1000 (96.40%, CI [95.06%, 97.39%], 0 fallbacks)",
+    "public_default_policy": "842/1000 (84.20%, CI [81.81%, 86.33%], 0 fallbacks)",
+    "canonical_C0_custom_policy": "968/1000 (96.80%, CI [95.52%, 97.72%], macro 96.83%, q10 91.67%, worst 83.33%)",
+    "canonical_C3_plus020_custom_policy": "958/1000 (95.80%, CI [94.37%, 96.88%], macro 95.83%, q10 85.83%, worst 75.00%)",
+    "custom_over_default_public_pp": "+12.20 pp (paired 95% CI [+9.70, +14.70] pp, first_only=152, second_only=30, exact McNemar p=7.7039e-21)"
+  },
+  "predeclared_selection_spec": {
+    "primary_objective": "F_robust = 0.34*P_pub + 0.44*sum(w_s * C_s for s in C0..C4) + 0.22*(0.85*B_mean + 0.15*B_worst)",
+    "canonical_c_formula": "C_s = 0.85*macro_mean + 0.10*q10_roster + 0.05*worst_roster",
+    "primary_crit_weights": {
+      "C0": 0.15,
+      "C1": 0.2,
+      "C2": 0.2,
+      "C3": 0.3,
+      "C4": 0.15
+    },
+    "alt_crit_weights": {
+      "uniform_plausible": {
+        "C1": 0.25,
+        "C2": 0.25,
+        "C3": 0.25,
+        "C4": 0.25
+      },
+      "nominal_only": {
+        "C0": 1.0
+      },
+      "additive_heavy": {
+        "C2": 0.2,
+        "C3": 0.5,
+        "C4": 0.3
+      }
+    },
+    "adversarial_behaviors_in_B": [
+      "B6_defensive_switch",
+      "B3_crit_aware",
+      "B5_priority_ambush",
+      "B8_bounded_two_ply"
+    ],
+    "selection_rule": "Select B (Ralts) iff: (1) delta_F_robust = F_robust(B) - F_robust(A) >= +0.0020 AND P_roster_pub_boot(F_robust(B) > F_robust(A)) >= 0.95 (paired 95% CI lower bound > 0); (2) no material official public regression: delta_P_pub >= -0.005 AND paired 95% CI lower bound >= -0.015; (3) bonus eligibility verified vs P0. Otherwise retain safer historical champion A (Azurill)."
+  },
+  "statistical_summary": {
+    "F_robust_A": 0.945,
+    "F_robust_B": 0.943122,
+    "delta_F_robust_B_minus_A": -0.001878,
+    "ci95_F_robust_delta": [
+      -0.006994,
+      0.002122
+    ],
+    "se_F_robust_delta": 0.002329,
+    "P_F_robust_B_gt_A": 0.1446,
+    "F_components_A": {
+      "F_robust": 0.945,
+      "public_wr": 0.962,
+      "crit_agg": 0.943675,
+      "behavior_mean": 0.923611,
+      "behavior_worst": 0.90873,
+      "behavior_agg": 0.921379,
+      "F_uniform_plausible": 0.944026,
+      "F_nominal_only": 0.948219,
+      "F_additive_heavy": 0.943964
+    },
+    "F_components_B": {
+      "F_robust": 0.943122,
+      "public_wr": 0.969,
+      "crit_agg": 0.946372,
+      "behavior_mean": 0.900794,
+      "behavior_worst": 0.873016,
+      "behavior_agg": 0.896627,
+      "F_uniform_plausible": 0.943212,
+      "F_nominal_only": 0.945146,
+      "F_additive_heavy": 0.942008
+    }
+  },
+  "sandbox_verification": {
+    "selected_finalist": "A_azurill",
+    "team_legal": true,
+    "team_errors": [],
+    "team_cost": 40,
+    "policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+    "policy_byte_identical_to_phase9": true,
+    "policy_size_bytes": 24614,
+    "true_cold_start_ms_5_spawns": [
+      91.77,
+      89.46,
+      87.32,
+      94.05,
+      79.89
+    ],
+    "mean_cold_start_ms": 88.5,
+    "live_sandbox_battles": 120,
+    "live_sandbox_wins": 115,
+    "live_sandbox_win_rate": 0.9583,
+    "battle_level_parity_matched": 120,
+    "battle_level_parity_total": 120,
+    "turn_decisions_timed": 1989,
+    "turn_level_parity_matched": 1989,
+    "turn_level_parity_total": 1989,
+    "illegal_actions": 0,
+    "timeouts_ge_1000ms": 0,
+    "exceptions": 0,
+    "fallbacks": 0,
+    "steady_state_mean_ms": 0.606,
+    "steady_state_p95_ms": 0.905,
+    "steady_state_max_ms": 73.058
+  }
+}

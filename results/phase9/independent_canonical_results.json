@@ -1,0 +1,59 @@
+{
+  "battles": 8400,
+  "wins": 8121,
+  "losses": 279,
+  "win_rate": 0.96679,
+  "macro_mean": 0.96679,
+  "q10_roster": 0.913,
+  "worst_roster": 0.85,
+  "raw_q10_roster": 0.913,
+  "raw_worst_roster": 0.85,
+  "avg_turns_in_wins": 12.881,
+  "mean_enemy_kos": 5.953,
+  "fallbacks": 0,
+  "rosters_covered": 84,
+  "by_behavior": {
+    "accuracy": 0.99368,
+    "defensive_l6": 0.9434,
+    "ko": 0.99286,
+    "mixed": 0.99029,
+    "offensive_l6": 0.96476,
+    "public_l6": 0.94242,
+    "speed_l6": 0.95094,
+    "status_l6": 0.95702
+  },
+  "by_family": {
+    "aggressive": 0.97321,
+    "coverage": 0.96548,
+    "high_accuracy": 0.95,
+    "optimized": 0.96964,
+    "strength": 0.9756
+  },
+  "turns_dist": {
+    "min": 8,
+    "p10": 11.0,
+    "median": 13.0,
+    "mean": 12.985,
+    "p90": 15.0,
+    "max": 22
+  },
+  "enemy_kos": {
+    "mean": 5.953,
+    "p10": 6.0,
+    "min": 2
+  },
+  "own_remaining_hp": {
+    "mean_hp": 393.75,
+    "mean_alive_mons": 3.075
+  },
+  "uncertainty": {
+    "fixed_rosters": 84,
+    "evals_per_roster": 100,
+    "stratified_macro_se": 0.00192,
+    "stratified_macro_ci95_approx": [
+      0.96302,
+      0.97055
+    ]
+  },
+  "wall_seconds": 24.78
+}

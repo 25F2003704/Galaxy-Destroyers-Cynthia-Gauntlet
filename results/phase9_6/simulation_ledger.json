@@ -1,0 +1,27 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "invocations": 29640,
+  "limit": 30000,
+  "remaining": 360,
+  "cache_hits": 59040,
+  "started_unix": 1795762749.6695163,
+  "elapsed_seconds": 168.66,
+  "seconds_limit": 1800,
+  "remaining_seconds": 1631.34,
+  "stopped_reason": null,
+  "by_category": {
+    "t2_pub_2000": 4000,
+    "t2_c0_2520": 5040,
+    "t2_c3_2520": 5040,
+    "t2_c1_1008": 2016,
+    "t2_c2_1008": 2016,
+    "t2_c4_1008": 2016,
+    "t2_adv_1008": 2016,
+    "opt_c5_1008": 2016,
+    "t4_p0_pub": 2000,
+    "t4_p0_c0": 1680,
+    "t4_p0_c3": 1680,
+    "t5_sandbox_120": 120
+  },
+  "updated_unix": 1795762918.3290365
+}

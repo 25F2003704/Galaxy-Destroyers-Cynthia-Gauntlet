@@ -1,0 +1,42 @@
+{
+  "engine_hash_expected": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "private_variants_inspected": false,
+  "frozen_files": {
+    "final_team.json": {
+      "sha256": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c",
+      "bytes": 2007
+    },
+    "final_policy.py": {
+      "sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+      "bytes": 24614
+    },
+    "final_default_team.json": {
+      "sha256": "856e3821195873e343b6b789205252500d1c6d06e07eec6742e3696cc96fd948",
+      "bytes": 1211
+    }
+  },
+  "predeclared_primary_crit_weights": {
+    "C0": 0.15,
+    "C1": 0.2,
+    "C2": 0.2,
+    "C3": 0.3,
+    "C4": 0.15
+  },
+  "predeclared_alt_crit_weights": {
+    "uniform_plausible": {
+      "C1": 0.25,
+      "C2": 0.25,
+      "C3": 0.25,
+      "C4": 0.25
+    },
+    "nominal_only": {
+      "C0": 1.0
+    },
+    "additive_heavy": {
+      "C2": 0.2,
+      "C3": 0.5,
+      "C4": 0.3
+    }
+  },
+  "predeclared_f_robust_formula": "F_robust = 0.34*P_pub + 0.44*sum(w_s * C_s for s in C0..C4) + 0.22*(0.85*B_mean + 0.15*B_worst), where C_s = 0.85*macro_mean + 0.10*q10_roster + 0.05*worst_roster"
+}

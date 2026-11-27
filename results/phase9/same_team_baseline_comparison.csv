@@ -1,0 +1,5 @@
+policy_arm,policy_id,canonical_battles,canonical_wins,canonical_macro,canonical_q10,canonical_worst,paired_delta_vs_p8_can,paired_se_can,public_battles,public_wins,public_win_rate,paired_delta_vs_p8_pub,paired_se_pub,avg_win_turns_can,avg_win_turns_pub,fallbacks
+A_updated_default_P0,P0,840,698,0.83095,0.6,0.5,0.1369,0.01406,400,339,0.8475,0.1175,0.0193,13.259,12.87,0
+B_phase7_P2_mean_threat,P2,840,813,0.96786,0.9,0.5,0.0,0.0,400,386,0.965,0.0,0.0,12.813,12.922,0
+C_phase8_coadapt_P2_high_ko,P9_frozen_champ,840,813,0.96786,0.9,0.5,0.0,0.0,400,386,0.965,0.0,0.0,12.809,12.868,0
+D_official_best_ref,org_best,840,788,0.9381,0.8,0.7,0.02976,0.01013,400,316,0.79,0.175,0.0215,13.338,12.975,0

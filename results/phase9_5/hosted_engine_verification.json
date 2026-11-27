@@ -1,0 +1,165 @@
+{
+  "hosted_url": "https://cynthias-gauntlet.onrender.com/",
+  "html_length_bytes": 24488,
+  "A_public_browser_asset_identity": {
+    "url": "https://cynthias-gauntlet.onrender.com/static/engine_bundle.json",
+    "raw_sha256": "9a803c8519544f6ceefdb88b8933fc16e7d7afd62a4b87cd270f837e567567fa",
+    "matches_archive_browser_bundle_9a803c85": true,
+    "matches_local_updated_raw_5ac5d8e1": false,
+    "matches_original_f9153bec": false,
+    "canonical_json_sha256": "bbc91b45d527983f102dccca0f49579b193a593ad5c71f8b98b54850c71792fc",
+    "file_count": 26
+  },
+  "B_local_python_backend_identity": {
+    "path": "updated_simulator/",
+    "known_bundle_sha256": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+    "local_source_canonical_sha256": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+    "file_count": 29
+  },
+  "canonical_diff_hosted_browser_vs_local_updated": {
+    "changed_file_count": 6,
+    "changed_files": [
+      "cynthia_data/DATA_NOTES.md",
+      "engine/__init__.py",
+      "engine/battle.py",
+      "engine/policy.py",
+      "engine/runner.py",
+      "variants/policy.json"
+    ],
+    "battle_mechanics_changed": [
+      "engine/battle.py"
+    ],
+    "default_policy_changed": [],
+    "supported_move_changes": {
+      "old_supported_count": 201,
+      "new_supported_count": 201,
+      "added_supported": [],
+      "removed_supported": [],
+      "old_unsupported_count": 266,
+      "new_unsupported_count": 266,
+      "added_unsupported": [],
+      "removed_unsupported": []
+    },
+    "configuration_changes": []
+  },
+  "canonical_diff_hosted_browser_vs_original": {
+    "changed_file_count": 10,
+    "battle_mechanics_changed": [],
+    "default_policy_changed": [
+      "engine/ai_config.py",
+      "engine/ai_core.py",
+      "engine/ai_search.py",
+      "engine/baseline_policy.py",
+      "engine/cynthia.py"
+    ]
+  },
+  "C_observable_hosted_backend_behavior": {
+    "team_tested": "updated_simulator/examples/team_example.json (organizer example team)",
+    "seeds_tested": [
+      11,
+      42,
+      107
+    ],
+    "all_winners_match": true,
+    "all_turns_match": true,
+    "all_moves_exact_match": true,
+    "all_damage_crits_exact_match": true,
+    "all_survivors_exact_match": true,
+    "per_seed": [
+      {
+        "seed": 11,
+        "hosted_winner": "b",
+        "local_winner": "b",
+        "winner_match": true,
+        "hosted_turns": 14,
+        "local_turns": 14,
+        "turns_match": true,
+        "hosted_first_faint_a": "lucario",
+        "local_first_faint_a": "lucario",
+        "hosted_survivors_hp": {
+          "a": {},
+          "b": {
+            "roserade": 135,
+            "garchomp": 160,
+            "gastrodon": 186
+          }
+        },
+        "local_survivors_hp": {
+          "a": {},
+          "b": {
+            "roserade": 135,
+            "garchomp": 160,
+            "gastrodon": 186
+          }
+        },
+        "survivors_hp_exact_match": true,
+        "move_sequence_exact_match": true,
+        "damage_and_crit_events_exact_match": true,
+        "hosted_log_event_count": 87,
+        "local_log_event_count": 87
+      },
+      {
+        "seed": 42,
+        "hosted_winner": "b",
+        "local_winner": "b",
+        "winner_match": true,
+        "hosted_turns": 15,
+        "local_turns": 15,
+        "turns_match": true,
+        "hosted_first_faint_a": "lucario",
+        "local_first_faint_a": "lucario",
+        "hosted_survivors_hp": {
+          "a": {},
+          "b": {
+            "garchomp": 172,
+            "roserade": 135,
+            "spiritomb": 125
+          }
+        },
+        "local_survivors_hp": {
+          "a": {},
+          "b": {
+            "garchomp": 172,
+            "roserade": 135,
+            "spiritomb": 125
+          }
+        },
+        "survivors_hp_exact_match": true,
+        "move_sequence_exact_match": true,
+        "damage_and_crit_events_exact_match": true,
+        "hosted_log_event_count": 90,
+        "local_log_event_count": 90
+      },
+      {
+        "seed": 107,
+        "hosted_winner": "b",
+        "local_winner": "b",
+        "winner_match": true,
+        "hosted_turns": 17,
+        "local_turns": 17,
+        "turns_match": true,
+        "hosted_first_faint_a": "lucario",
+        "local_first_faint_a": "lucario",
+        "hosted_survivors_hp": {
+          "a": {},
+          "b": {
+            "spiritomb": 125,
+            "garchomp": 132
+          }
+        },
+        "local_survivors_hp": {
+          "a": {},
+          "b": {
+            "spiritomb": 125,
+            "garchomp": 132
+          }
+        },
+        "survivors_hp_exact_match": true,
+        "move_sequence_exact_match": true,
+        "damage_and_crit_events_exact_match": true,
+        "hosted_log_event_count": 97,
+        "local_log_event_count": 97
+      }
+    ]
+  }
+}

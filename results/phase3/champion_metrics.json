@@ -1,0 +1,81 @@
+{
+  "rank": "1",
+  "validation_wins": "1820",
+  "validation_battles": "2000",
+  "validation_rate": "91.0",
+  "cost": "40",
+  "slaking": "True",
+  "wins": "9147",
+  "battles": "10000",
+  "win_rate": "91.47",
+  "wilson95": [
+    90.906,
+    92.002
+  ],
+  "paired_candidate_only_wins": "2593",
+  "paired_champion_only_wins": "621",
+  "paired_net_wins": "1972",
+  "team": [
+    {
+      "species": "ralts",
+      "moves": [
+        "ice-punch",
+        "thunderbolt",
+        "fire-punch",
+        "thunder-punch"
+      ]
+    },
+    {
+      "species": "gyarados",
+      "moves": [
+        "aqua-tail",
+        "earthquake",
+        "ice-beam",
+        "stone-edge"
+      ]
+    },
+    {
+      "species": "slaking",
+      "moves": [
+        "earthquake",
+        "brick-break",
+        "strength",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "feebas",
+      "moves": [
+        "waterfall",
+        "ice-beam",
+        "blizzard",
+        "water-pulse"
+      ]
+    },
+    {
+      "species": "kadabra",
+      "moves": [
+        "confusion",
+        "energy-ball",
+        "psychic",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "gallade",
+      "moves": [
+        "brick-break",
+        "leaf-blade",
+        "ice-punch",
+        "zen-headbutt"
+      ]
+    }
+  ],
+  "valid": "True",
+  "cynthia_kos_per_battle": 5.861,
+  "remaining_cynthia_hp_per_battle": 10.6705,
+  "validation_seed_block": [
+    90000,
+    91999
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "species": "ralts",
+    "moves": [
+      "ice-punch",
+      "thunderbolt",
+      "fire-punch",
+      "thunder-punch"
+    ]
+  },
+  {
+    "species": "gyarados",
+    "moves": [
+      "aqua-tail",
+      "earthquake",
+      "ice-beam",
+      "stone-edge"
+    ]
+  },
+  {
+    "species": "slaking",
+    "moves": [
+      "earthquake",
+      "brick-break",
+      "strength",
+      "ice-punch"
+    ]
+  },
+  {
+    "species": "feebas",
+    "moves": [
+      "waterfall",
+      "ice-beam",
+      "blizzard",
+      "water-pulse"
+    ]
+  },
+  {
+    "species": "kadabra",
+    "moves": [
+      "confusion",
+      "energy-ball",
+      "psychic",
+      "shadow-ball"
+    ]
+  },
+  {
+    "species": "gallade",
+    "moves": [
+      "brick-break",
+      "leaf-blade",
+      "ice-punch",
+      "zen-headbutt"
+    ]
+  }
+]

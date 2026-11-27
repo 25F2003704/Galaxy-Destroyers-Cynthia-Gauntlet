@@ -1,0 +1,186 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "fair_public_2000": {
+    "battles": 2000,
+    "wins": 1924,
+    "losses": 76,
+    "win_rate": 0.962,
+    "avg_turns_in_wins": 13.06,
+    "mean_enemy_kos": 6.0,
+    "fallbacks": 0,
+    "turns_dist": {
+      "min": 8,
+      "p10": 11.0,
+      "median": 13.0,
+      "mean": 13.171,
+      "p90": 15.0,
+      "max": 19
+    },
+    "enemy_kos": {
+      "mean": 6.0,
+      "p10": 6.0,
+      "min": 6
+    },
+    "own_remaining_hp": {
+      "mean_hp": 0.0,
+      "mean_alive_mons": 0.0
+    },
+    "wilson_ci95": [
+      0.9527,
+      0.96953
+    ],
+    "wall_seconds": 7.19
+  },
+  "practice_personalities_300_each": {
+    "public": {
+      "battles": 300,
+      "wins": 290,
+      "losses": 10,
+      "win_rate": 0.96667,
+      "avg_turns_in_wins": 12.738,
+      "mean_enemy_kos": 6.0,
+      "fallbacks": 0,
+      "turns_dist": {
+        "min": 9,
+        "p10": 11.0,
+        "median": 13.0,
+        "mean": 12.837,
+        "p90": 15.0,
+        "max": 18
+      },
+      "enemy_kos": {
+        "mean": 6.0,
+        "p10": 6.0,
+        "min": 6
+      },
+      "own_remaining_hp": {
+        "mean_hp": 0.0,
+        "mean_alive_mons": 0.0
+      },
+      "wilson_ci95": [
+        0.93974,
+        0.9818
+      ]
+    },
+    "offensive": {
+      "battles": 300,
+      "wins": 293,
+      "losses": 7,
+      "win_rate": 0.97667,
+      "avg_turns_in_wins": 12.696,
+      "mean_enemy_kos": 6.0,
+      "fallbacks": 0,
+      "turns_dist": {
+        "min": 9,
+        "p10": 11.0,
+        "median": 13.0,
+        "mean": 12.76,
+        "p90": 15.0,
+        "max": 16
+      },
+      "enemy_kos": {
+        "mean": 6.0,
+        "p10": 6.0,
+        "min": 6
+      },
+      "own_remaining_hp": {
+        "mean_hp": 0.0,
+        "mean_alive_mons": 0.0
+      },
+      "wilson_ci95": [
+        0.95263,
+        0.98865
+      ]
+    },
+    "defensive": {
+      "battles": 300,
+      "wins": 289,
+      "losses": 11,
+      "win_rate": 0.96333,
+      "avg_turns_in_wins": 13.408,
+      "mean_enemy_kos": 6.0,
+      "fallbacks": 0,
+      "turns_dist": {
+        "min": 10,
+        "p10": 11.0,
+        "median": 14.0,
+        "mean": 13.543,
+        "p90": 15.1,
+        "max": 19
+      },
+      "enemy_kos": {
+        "mean": 6.0,
+        "p10": 6.0,
+        "min": 6
+      },
+      "own_remaining_hp": {
+        "mean_hp": 0.0,
+        "mean_alive_mons": 0.0
+      },
+      "wilson_ci95": [
+        0.93555,
+        0.9794
+      ]
+    },
+    "speed": {
+      "battles": 300,
+      "wins": 287,
+      "losses": 13,
+      "win_rate": 0.95667,
+      "avg_turns_in_wins": 13.073,
+      "mean_enemy_kos": 6.0,
+      "fallbacks": 0,
+      "turns_dist": {
+        "min": 9,
+        "p10": 11.0,
+        "median": 13.0,
+        "mean": 13.193,
+        "p90": 15.0,
+        "max": 17
+      },
+      "enemy_kos": {
+        "mean": 6.0,
+        "p10": 6.0,
+        "min": 6
+      },
+      "own_remaining_hp": {
+        "mean_hp": 0.0,
+        "mean_alive_mons": 0.0
+      },
+      "wilson_ci95": [
+        0.92728,
+        0.9745
+      ]
+    },
+    "status": {
+      "battles": 300,
+      "wins": 290,
+      "losses": 10,
+      "win_rate": 0.96667,
+      "avg_turns_in_wins": 13.324,
+      "mean_enemy_kos": 6.0,
+      "fallbacks": 0,
+      "turns_dist": {
+        "min": 9,
+        "p10": 11.0,
+        "median": 13.0,
+        "mean": 13.42,
+        "p90": 15.0,
+        "max": 19
+      },
+      "enemy_kos": {
+        "mean": 6.0,
+        "p10": 6.0,
+        "min": 6
+      },
+      "own_remaining_hp": {
+        "mean_hp": 0.0,
+        "mean_alive_mons": 0.0
+      },
+      "wilson_ci95": [
+        0.93974,
+        0.9818
+      ]
+    }
+  }
+}

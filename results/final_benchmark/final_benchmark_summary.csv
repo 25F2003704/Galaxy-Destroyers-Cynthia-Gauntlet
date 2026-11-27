@@ -1,0 +1,5 @@
+arm,battles,wins,losses,win_pct,ci95_lo_pct,ci95_hi_pct,avg_winning_turns,fallbacks,canonical_macro_pct,canonical_q10_pct,canonical_worst_pct
+1_public_custom_policy,1000,964,36,96.4,95.06,97.39,12.988,0,,,
+2_public_default_policy,1000,842,158,84.2,81.81,86.33,13.089,0,,,
+3_canonical_C0_custom_policy,1000,968,32,96.8,95.52,97.72,12.814,0,96.83,91.67,83.33
+4_canonical_C3_plus020_custom_policy,1000,958,42,95.8,94.37,96.88,11.711,0,95.83,85.83,75.0

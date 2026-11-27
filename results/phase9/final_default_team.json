@@ -1,0 +1,65 @@
+{
+  "team": [
+    {
+      "species": "azurill",
+      "moves": [
+        "body-slam",
+        "surf",
+        "ice-beam",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "slaking",
+      "moves": [
+        "ice-punch",
+        "earthquake",
+        "strength",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-punch",
+        "brick-break",
+        "night-slash",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "marill",
+      "moves": [
+        "aqua-jet",
+        "ice-beam",
+        "surf",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "kadabra",
+      "moves": [
+        "psychic",
+        "energy-ball",
+        "signal-beam",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "heracross",
+      "moves": [
+        "megahorn",
+        "brick-break",
+        "stone-edge",
+        "earthquake"
+      ]
+    }
+  ],
+  "team_sig": "be101730e69e1b95708590719e1d29d5d36e63cb00b40c1d259d05ea77a659ca",
+  "architecture": "slaking",
+  "cost": 40,
+  "policy": "P0",
+  "validation_F": 0.794296,
+  "validation_macro": 0.84821,
+  "validation_public": 0.825
+}

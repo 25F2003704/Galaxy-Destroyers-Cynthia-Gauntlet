@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "sealed_excluded_ranges": {
+    "phase3": "80000..135999",
+    "phase4": "410001..1801175",
+    "phase6": "600101..1000199",
+    "phase7": "2000000..2720999",
+    "phase8": "3000000..3729999"
+  },
+  "phase9_disjoint_blocks": {
+    "canonical_eval_gen_seed": 4100001,
+    "canonical_eval_battle_seeds": {
+      "start": 4200000,
+      "end": 4249999
+    },
+    "public_eval_seeds": {
+      "start": 4300000,
+      "end": 4309999
+    },
+    "personality_eval_seeds": {
+      "start": 4310000,
+      "end": 4319999
+    },
+    "adversarial_stress_seeds": {
+      "start": 4350000,
+      "end": 4359999
+    },
+    "diagnostic_loss_seeds": {
+      "start": 4400000,
+      "end": 4449999
+    },
+    "challenger_dev_seeds": {
+      "start": 4500000,
+      "end": 4549999
+    },
+    "challenger_final_seeds": {
+      "start": 4600000,
+      "end": 4649999
+    },
+    "same_team_baseline_seeds": {
+      "start": 4700000,
+      "end": 4749999
+    },
+    "boss_redirect_seeds": {
+      "start": 4780000,
+      "end": 4789999
+    },
+    "sandbox_reliability_seeds": {
+      "start": 4800000,
+      "end": 4809999
+    }
+  }
+}

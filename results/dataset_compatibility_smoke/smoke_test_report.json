@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "learnsets_sha256": {
+    "original": "8eb784b4db415bc134b95748af85976cd2cefca8051a7e8404da37319a5ae823",
+    "cynthia_data_checking": "ccda4e42c4cf39cba7e16a413ebed53ac556f8bbb7aec18ee4bb8d0ac375167c"
+  },
+  "submission_hashes": {
+    "team_before": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c",
+    "team_after": "83e2c172f130ad37d6c7bad0c9618d4a4c8a40ad22a68e2fdd76dcd2c5cf197c",
+    "policy_before": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+    "policy_after": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea"
+  },
+  "updated_simulator_integrity": {
+    "before": true,
+    "after": true,
+    "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7"
+  },
+  "validation": {
+    "original": {
+      "team_valid": true,
+      "team_errors": [],
+      "policy_check": {
+        "valid": true,
+        "errors": [],
+        "latencies_ms": [
+          276.1,
+          1.44,
+          0.81
+        ],
+        "max_latency_ms": 276.1
+      }
+    },
+    "isolated_new": {
+      "team_valid": true,
+      "team_errors": [],
+      "policy_check": {
+        "valid": true,
+        "errors": [],
+        "latencies_ms": [
+          300.72,
+          1.8,
+          1.33
+        ],
+        "max_latency_ms": 300.72
+      }
+    }
+  },
+  "battle_comparison_100_public_seeds": {
+    "seeds_tested": 100,
+    "seed_range": [
+      0,
+      99
+    ],
+    "wins_original": 99,
+    "wins_isolated_new": 99,
+    "fallbacks_original": 0,
+    "fallbacks_isolated_new": 0,
+    "total_damage_events_verified": 1836,
+    "total_critical_hit_events_verified": 129,
+    "outcome_matches": 100,
+    "turn_count_matches": 100,
+    "player_action_choice_matches": 100,
+    "opponent_action_choice_matches": 100,
+    "damage_event_matches": 100,
+    "crit_event_matches": 100,
+    "full_battle_log_sha256_matches": 100,
+    "mismatches": [],
+    "runtime_seconds": {
+      "original": 11.161,
+      "isolated_new": 11.148
+    }
+  },
+  "candidate_list_comparison": {
+    "species_count_equal": true,
+    "species_count": 505,
+    "eligible_species_count_equal": true,
+    "eligible_species_count": 443,
+    "eligible_species_ordered_equal": true,
+    "supported_moves_by_species_ordered_equal": true,
+    "p2_strength_order_equal": true,
+    "p2_efficiency_order_equal": true,
+    "p2_top14_moves_ordered_equal": true,
+    "p2_candidates_ordered_equal": true,
+    "hashes_orig": {
+      "supported_moves_by_species_sha256": "ccd199e58e034efc4dabba6ec36ce3d06b0383916c17d169d669be4ece49bf09",
+      "p2_strength_order_sha256": "7ae4f3b9cd95babcdfd9d5ab50cdaf17c2102b6c8efbed5102c0a0cf9a01fb9a",
+      "p2_efficiency_order_sha256": "c41dda6d8b4a6ce08ebeb2c4398618d4c97288698fc75bf3449ed980234c8ad8",
+      "p2_top14_moves_ordered_sha256": "9118d2f8f1f8e82b129ac7ce6d2e1dc3d612e0ff3205fb116e5952c388269920",
+      "p2_candidates_ordered_sha256": "e30eba561bb521f9ac5c2cf513f22d83eb3f97a8ae3b1e4ef600f2c31c732da4"
+    },
+    "hashes_new": {
+      "supported_moves_by_species_sha256": "ccd199e58e034efc4dabba6ec36ce3d06b0383916c17d169d669be4ece49bf09",
+      "p2_strength_order_sha256": "7ae4f3b9cd95babcdfd9d5ab50cdaf17c2102b6c8efbed5102c0a0cf9a01fb9a",
+      "p2_efficiency_order_sha256": "c41dda6d8b4a6ce08ebeb2c4398618d4c97288698fc75bf3449ed980234c8ad8",
+      "p2_top14_moves_ordered_sha256": "9118d2f8f1f8e82b129ac7ce6d2e1dc3d612e0ff3205fb116e5952c388269920",
+      "p2_candidates_ordered_sha256": "e30eba561bb521f9ac5c2cf513f22d83eb3f97a8ae3b1e4ef600f2c31c732da4"
+    }
+  }
+}

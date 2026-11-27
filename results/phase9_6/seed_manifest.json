@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "phase": "9.6",
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "sealed_excluded_ranges": {
+    "phase3_to_6": "80000..1801175",
+    "phase7": "2000000..2720999",
+    "phase8": "3000000..3729999",
+    "phase9": "4000000..4999999",
+    "phase9_5": "5000000..5609999"
+  },
+  "phase9_6_disjoint_blocks": {
+    "public_paired_2000": {
+      "start": 6000000,
+      "end": 6001999
+    },
+    "canonical_bank_gen_seed": 6100001,
+    "c0_paired_2520": {
+      "start": 6110000,
+      "end": 6112519
+    },
+    "c3_paired_2520": {
+      "start": 6120000,
+      "end": 6122519
+    },
+    "c1_paired_1008": {
+      "start": 6130000,
+      "end": 6131007
+    },
+    "c2_paired_1008": {
+      "start": 6140000,
+      "end": 6141007
+    },
+    "c4_paired_1008": {
+      "start": 6150000,
+      "end": 6151007
+    },
+    "adv_paired_1008": {
+      "start": 6160000,
+      "end": 6161007
+    },
+    "c5_stress_1008": {
+      "start": 6170000,
+      "end": 6171007
+    },
+    "sandbox_parity_120": {
+      "start": 6500000,
+      "end": 6500119
+    }
+  },
+  "verification": {
+    "disjoint_verified": true,
+    "overlaps": []
+  }
+}

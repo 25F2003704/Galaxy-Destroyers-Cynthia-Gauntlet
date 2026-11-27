@@ -1,0 +1,21 @@
+{
+  "Slaking": {
+    "teams": 146,
+    "mean_training_win_rate_percent": 77.658,
+    "best_training_win_rate_percent": 89.0,
+    "seed_block": [
+      81500,
+      81599
+    ]
+  },
+  "No Slaking": {
+    "teams": 34,
+    "mean_training_win_rate_percent": 0.471,
+    "best_training_win_rate_percent": 6.0,
+    "seed_block": [
+      81500,
+      81599
+    ]
+  },
+  "top10_holdout_slaking_count": 10
+}

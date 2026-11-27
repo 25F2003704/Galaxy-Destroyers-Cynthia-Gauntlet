@@ -1,0 +1,60 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "policies": {
+    "best_policy.py": {
+      "size_bytes": 24617,
+      "under_25kb": true,
+      "ast_violations": [],
+      "has_choose_move": true,
+      "battles": 10,
+      "wins": 2,
+      "fallbacks": 0,
+      "parity_decisions": 184,
+      "parity_matches": 184,
+      "parity_rate": 1.0,
+      "sandbox_cold_first_turn_ms": 180.42,
+      "sandbox_steady_mean_ms": 1.805,
+      "sandbox_steady_p95_ms": 3.982,
+      "sandbox_steady_max_ms": 6.446,
+      "inproc_mean_ms": 0.798,
+      "sandbox_battles_per_sec": 5.9
+    },
+    "fast_policy.py": {
+      "size_bytes": 24617,
+      "under_25kb": true,
+      "ast_violations": [],
+      "has_choose_move": true,
+      "battles": 10,
+      "wins": 2,
+      "fallbacks": 0,
+      "parity_decisions": 184,
+      "parity_matches": 184,
+      "parity_rate": 1.0,
+      "sandbox_cold_first_turn_ms": 190.462,
+      "sandbox_steady_mean_ms": 1.538,
+      "sandbox_steady_p95_ms": 3.136,
+      "sandbox_steady_max_ms": 8.904,
+      "inproc_mean_ms": 0.7008,
+      "sandbox_battles_per_sec": 7.61
+    },
+    "robust_policy.py": {
+      "size_bytes": 24617,
+      "under_25kb": true,
+      "ast_violations": [],
+      "has_choose_move": true,
+      "battles": 10,
+      "wins": 2,
+      "fallbacks": 0,
+      "parity_decisions": 184,
+      "parity_matches": 184,
+      "parity_rate": 1.0,
+      "sandbox_cold_first_turn_ms": 131.633,
+      "sandbox_steady_mean_ms": 2.16,
+      "sandbox_steady_p95_ms": 6.207,
+      "sandbox_steady_max_ms": 13.268,
+      "inproc_mean_ms": 0.8542,
+      "sandbox_battles_per_sec": 6.51
+    }
+  },
+  "budget_used": 35732
+}

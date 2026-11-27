@@ -1,0 +1,26 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "invocations": 35732,
+  "limit": 40000,
+  "remaining": 4268,
+  "started_unix": 1795663150.6473637,
+  "elapsed_seconds": 600.59,
+  "seconds_limit": 3600,
+  "remaining_seconds": 2999.41,
+  "by_category": {
+    "worker_benchmark": 160,
+    "profile": 10,
+    "stage1_screen": 8928,
+    "stage2_ablation": 4464,
+    "stage3_tune_a": 3360,
+    "stage3_tune_b": 1824,
+    "stage4_validation": 4992,
+    "stage5_holdout": 8720,
+    "stage5_personalities": 1600,
+    "stage5_policy_redirect": 300,
+    "stage6_surrogate": 1008,
+    "stage6_surrogate_archive": 336,
+    "sandbox_verification": 30
+  },
+  "updated_unix": 1795663751.2334466
+}

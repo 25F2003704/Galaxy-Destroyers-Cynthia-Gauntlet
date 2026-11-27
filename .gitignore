@@ -1,0 +1,29 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Simulator packages (supply externally per docs/REPRODUCIBILITY.md)
+official_simulator/
+updated_simulator/
+variants_private/
+cynthia_data/
+
+# Local caches, databases, and scratch files
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

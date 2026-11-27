@@ -1,0 +1,282 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "champion_team": {
+    "label": "coadapt_P2_high_ko",
+    "team": [
+      {
+        "species": "azurill",
+        "moves": [
+          "body-slam",
+          "surf",
+          "ice-beam",
+          "iron-tail"
+        ]
+      },
+      {
+        "species": "slaking",
+        "moves": [
+          "ice-punch",
+          "earthquake",
+          "strength",
+          "brick-break"
+        ]
+      },
+      {
+        "species": "weavile",
+        "moves": [
+          "ice-punch",
+          "brick-break",
+          "night-slash",
+          "iron-tail"
+        ]
+      },
+      {
+        "species": "marill",
+        "moves": [
+          "aqua-jet",
+          "ice-beam",
+          "surf",
+          "brick-break"
+        ]
+      },
+      {
+        "species": "kadabra",
+        "moves": [
+          "psychic",
+          "energy-ball",
+          "signal-beam",
+          "shadow-ball"
+        ]
+      },
+      {
+        "species": "heracross",
+        "moves": [
+          "megahorn",
+          "brick-break",
+          "stone-edge",
+          "earthquake"
+        ]
+      }
+    ],
+    "team_sig": "be101730e69e1b95708590719e1d29d5d36e63cb00b40c1d259d05ea77a659ca",
+    "architecture": "slaking",
+    "cost": 40,
+    "policy": "P2",
+    "params": {
+      "threat_mode": "mean",
+      "agg_mix": 0.7,
+      "risk_aversion": 0.1,
+      "ko_opp_reward": 1.8,
+      "ko_own_penalty": 1.35,
+      "opp_hp_weight": 1.0,
+      "own_hp_weight": 0.85,
+      "tempo_weight": 0.14,
+      "priority_weight": 0.12,
+      "drain_weight": 0.45,
+      "recoil_weight": 0.65,
+      "pp_low_penalty": 0.04,
+      "counter_preserve_weight": 0.22,
+      "coverage_weight": 0.12,
+      "endgame_weight": 0.18,
+      "catastrophic_penalty": 0.35,
+      "switch_cost": 0.12,
+      "switch_gain_margin": 0.18,
+      "sacrifice_bonus": 0.2,
+      "switch_hysteresis": 0.28,
+      "lookahead_discount": 0.85,
+      "beam_me": 3,
+      "beam_opp": 2,
+      "node_budget": 36,
+      "adaptive_margin": 0.28,
+      "adaptive_use_two_ply": true
+    },
+    "validation_F": 0.979152,
+    "validation_macro": 0.98512,
+    "validation_public": 0.9875
+  },
+  "champion_policy_file": "results/phase8/champion_policy.py",
+  "champion_policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+  "holdout_performance": {
+    "arm_label": "phase8_champion + P2 (coadapt_P2_high_ko)",
+    "policy": "P2",
+    "fitness_F": 0.95154,
+    "canonical": {
+      "battles": 2016,
+      "wins": 1936,
+      "losses": 80,
+      "win_rate": 0.96032,
+      "macro_mean": 0.96032,
+      "q10_roster": 0.8875,
+      "worst_roster": 0.79167,
+      "raw_q10_roster": 0.8875,
+      "raw_worst_roster": 0.79167,
+      "avg_turns_in_wins": 12.95,
+      "mean_enemy_kos": 0.0,
+      "fallbacks": 0,
+      "rosters_covered": 84,
+      "by_behavior": {
+        "accuracy": 0.99091,
+        "defensive_l6": 0.91667,
+        "ko": 0.99296,
+        "mixed": 0.99615,
+        "offensive_l6": 0.94841,
+        "public_l6": 0.93116,
+        "speed_l6": 0.94672,
+        "status_l6": 0.95833
+      },
+      "by_family": {
+        "aggressive": 0.95833,
+        "coverage": 0.9675,
+        "high_accuracy": 0.96394,
+        "optimized": 0.95,
+        "strength": 0.96212
+      }
+    },
+    "canonical_uncertainty": {
+      "fixed_rosters": 84,
+      "configs_per_roster_evals": 24,
+      "stratified_macro_se": 0.00421,
+      "stratified_macro_ci95_approx": [
+        0.95206,
+        0.96857
+      ],
+      "roster_iqr": [
+        0.91667,
+        1.0
+      ],
+      "roster_median": 0.95833
+    },
+    "public": {
+      "battles": 200,
+      "wins": 193,
+      "losses": 7,
+      "win_rate": 0.965,
+      "avg_turns_in_wins": 13.114,
+      "mean_enemy_kos": 5.96,
+      "fallbacks": 0
+    },
+    "public_wilson_ci95": [
+      0.92953,
+      0.98294
+    ],
+    "fallbacks": 0,
+    "wall_seconds": 0.0
+  },
+  "sandbox_verification": {
+    "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+    "policy_file": "results/phase8/champion_policy.py",
+    "policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+    "policy_mode": "P2",
+    "size_bytes": 24614,
+    "under_25kb": true,
+    "ast_violations": [],
+    "has_choose_move": true,
+    "edge_cases_legal_no_fallback": true,
+    "live_sandbox_battles": 50,
+    "by_variant": {
+      "public": {
+        "battles": 10,
+        "wins": 10
+      },
+      "offensive": {
+        "battles": 10,
+        "wins": 10
+      },
+      "defensive": {
+        "battles": 10,
+        "wins": 8
+      },
+      "speed": {
+        "battles": 10,
+        "wins": 10
+      },
+      "status": {
+        "battles": 10,
+        "wins": 9
+      }
+    },
+    "fallbacks": 0,
+    "parity_decisions": 827,
+    "parity_matches": 827,
+    "parity_rate": 1.0,
+    "cold_turn1_ms": 0.747,
+    "steady_mean_ms": 0.599,
+    "steady_p95_ms": 0.961,
+    "steady_max_ms": 6.09,
+    "inproc_mean_ms": 0.2475,
+    "sandbox_bps": 27.63
+  },
+  "budget_final": {
+    "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+    "invocations": 87989,
+    "limit": 150000,
+    "remaining": 62011,
+    "cache_hits": 25401,
+    "surrogate_screens": 5016,
+    "started_unix": 1795664502.073462,
+    "elapsed_seconds": 747.73,
+    "seconds_limit": 7200,
+    "remaining_seconds": 6452.27,
+    "stopped_reason": null,
+    "by_category": {
+      "worker_benchmark": 480,
+      "stageC_init": 7904,
+      "stageB_gen01": 1254,
+      "stageC_gen01": 728,
+      "stageB_gen02": 1254,
+      "stageC_gen02": 728,
+      "stageB_gen03": 1254,
+      "stageC_gen03": 728,
+      "stageB_gen04": 1254,
+      "stageC_gen04": 728,
+      "stageB_gen05": 1380,
+      "stageC_gen05": 896,
+      "stageB_gen06": 1380,
+      "stageC_gen06": 896,
+      "stageB_gen07": 1380,
+      "stageC_gen07": 896,
+      "stageB_gen08": 1380,
+      "stageC_gen08": 896,
+      "stageB_gen09": 1380,
+      "stageC_gen09": 896,
+      "stageB_gen10": 1380,
+      "stageC_gen10": 896,
+      "stageB_gen11": 1380,
+      "stageC_gen11": 896,
+      "stageB_gen12": 1380,
+      "stageC_gen12": 896,
+      "stageB_gen13": 1380,
+      "stageC_gen13": 896,
+      "stageB_gen14": 1380,
+      "stageC_gen14": 896,
+      "stageB_gen15": 1380,
+      "stageC_gen15": 896,
+      "stageB_gen16": 1380,
+      "stageC_gen16": 896,
+      "stageB_gen17": 1254,
+      "stageC_gen17": 728,
+      "stageB_gen18": 1254,
+      "stageC_gen18": 728,
+      "stageB_gen19": 1254,
+      "stageC_gen19": 728,
+      "stageB_gen20": 1254,
+      "stageC_gen20": 728,
+      "task9_local_screen": 1782,
+      "task9_local_full": 1274,
+      "task8_cmp_P3": 992,
+      "task8_cmp_P6": 992,
+      "task8_cmp_P0": 992,
+      "task8_cmp_org_best": 992,
+      "task8_pivot_p3_screen": 1065,
+      "task8_pivot_p3_full": 448,
+      "stageD_validation": 5824,
+      "stageD_default_val": 1248,
+      "final_holdout_canonical": 16128,
+      "final_holdout_public": 1600,
+      "stress_personalities": 2500,
+      "stress_policy_boss_redirect": 500,
+      "sandbox_verification": 100
+    },
+    "updated_unix": 1795665249.8004973
+  }
+}

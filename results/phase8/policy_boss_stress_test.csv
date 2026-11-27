@@ -1,0 +1,25 @@
+arm_label,policy,mode,variant,battles,wins,losses,win_rate,wilson_ci95,avg_turns_in_wins,fallbacks
+phase3_champion + P2_mean_threat,P2,fair_practice,public,100,76,24,0.76,"[0.66768, 0.83309]",13.237,0
+phase3_champion + P2_mean_threat,P2,fair_practice,offensive,100,73,27,0.73,"[0.63568, 0.8073]",13.178,0
+phase3_champion + P2_mean_threat,P2,fair_practice,defensive,100,80,20,0.8,"[0.71117, 0.86663]",13.575,0
+phase3_champion + P2_mean_threat,P2,fair_practice,speed,100,70,30,0.7,"[0.60415, 0.78105]",13.557,0
+phase3_champion + P2_mean_threat,P2,fair_practice,status,100,86,14,0.86,"[0.77863, 0.91474]",13.395,0
+phase3_champion + P2_mean_threat,P2,runner_policy_redirect,policy (Giratina boss),100,34,66,0.34,"[0.25462, 0.43722]",13.471,0
+org_eval_script_team (run_1000) + org_best_ref,org_best,fair_practice,public,100,82,18,0.82,"[0.73333, 0.883]",15.415,0
+org_eval_script_team (run_1000) + org_best_ref,org_best,fair_practice,offensive,100,91,9,0.91,"[0.83774, 0.95193]",15.308,0
+org_eval_script_team (run_1000) + org_best_ref,org_best,fair_practice,defensive,100,82,18,0.82,"[0.73333, 0.883]",16.341,0
+org_eval_script_team (run_1000) + org_best_ref,org_best,fair_practice,speed,100,82,18,0.82,"[0.73333, 0.883]",15.573,0
+org_eval_script_team (run_1000) + org_best_ref,org_best,fair_practice,status,100,87,13,0.87,"[0.7902, 0.92243]",16.023,0
+org_eval_script_team (run_1000) + org_best_ref,org_best,runner_policy_redirect,policy (Giratina boss),100,30,70,0.3,"[0.21895, 0.39585]",14.667,0
+phase8_default_champion + P0,P0,fair_practice,public,100,86,14,0.86,"[0.77863, 0.91474]",12.814,0
+phase8_default_champion + P0,P0,fair_practice,offensive,100,83,17,0.83,"[0.74452, 0.89106]",12.867,0
+phase8_default_champion + P0,P0,fair_practice,defensive,100,83,17,0.83,"[0.74452, 0.89106]",14.241,0
+phase8_default_champion + P0,P0,fair_practice,speed,100,89,11,0.89,"[0.81369, 0.93746]",13.202,0
+phase8_default_champion + P0,P0,fair_practice,status,100,74,26,0.74,"[0.64629, 0.81595]",13.068,0
+phase8_default_champion + P0,P0,runner_policy_redirect,policy (Giratina boss),100,86,14,0.86,"[0.77863, 0.91474]",12.814,0
+phase8_champion + P2 (coadapt_P2_high_ko),P2,fair_practice,public,100,98,2,0.98,"[0.92999, 0.9945]",12.939,0
+phase8_champion + P2 (coadapt_P2_high_ko),P2,fair_practice,offensive,100,100,0,1.0,"[0.96301, 1.0]",12.38,0
+phase8_champion + P2 (coadapt_P2_high_ko),P2,fair_practice,defensive,100,98,2,0.98,"[0.92999, 0.9945]",13.439,0
+phase8_champion + P2 (coadapt_P2_high_ko),P2,fair_practice,speed,100,97,3,0.97,"[0.91548, 0.98975]",12.876,0
+phase8_champion + P2 (coadapt_P2_high_ko),P2,fair_practice,status,100,99,1,0.99,"[0.94551, 0.99823]",13.253,0
+phase8_champion + P2 (coadapt_P2_high_ko),P2,runner_policy_redirect,policy (Giratina boss),100,57,43,0.57,"[0.47215, 0.66267]",13.421,0

@@ -1,0 +1,11 @@
+operator,attempts,valid,valid_rate,promising_rate
+crossover,1609,654,0.4065,0.0
+lead,393,393,1.0,0.0204
+move,690,690,1.0,0.0551
+move_order,281,281,1.0,0.0569
+moveset,571,571,1.0,0.0525
+novel_species,261,261,1.0,0.0766
+replace_one,773,773,1.0,0.1035
+replace_two,523,523,1.0,0.0172
+team_order,411,411,1.0,0.073
+upgrade_downgrade,331,331,1.0,0.0816

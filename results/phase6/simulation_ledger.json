@@ -1,0 +1,18 @@
+{
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "invocations": 4865,
+  "limit": 5000,
+  "remaining": 135,
+  "by_category": {
+    "regression": 121,
+    "equivalence": 66,
+    "benchmark": 250,
+    "champion_screen": 1270,
+    "champion_promoted": 1280,
+    "policy_fair_public": 860,
+    "policy_runner_redirect": 450,
+    "public_variants": 400,
+    "canonical_smoke": 168
+  },
+  "updated_unix": 1795762987.9325902
+}

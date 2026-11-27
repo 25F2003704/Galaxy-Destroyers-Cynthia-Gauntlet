@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "engine_hash": "5ac5d8e1887017843328ffee7049bb85a62a0c1642088bcc6ad110438da9bbe7",
+  "sealed_excluded_ranges": {
+    "phase3": "80000..135999 (holdout 100000..109999)",
+    "phase4": "410001, 520003, 630007, 740000..1801175",
+    "phase6": "600101, 610000..610083, 1000000..1000199"
+  },
+  "phase7_disjoint_blocks": {
+    "diagnostic_smoke": {
+      "start": 2000000,
+      "end": 2000999
+    },
+    "canonical_train_bank_gen_seed": 2100001,
+    "canonical_train_battle_seeds": {
+      "start": 2200000,
+      "end": 2299999
+    },
+    "canonical_valid_bank_gen_seed": 2300003,
+    "canonical_valid_battle_seeds": {
+      "start": 2400000,
+      "end": 2499999
+    },
+    "canonical_holdout_bank_gen_seed": 2500007,
+    "canonical_holdout_battle_seeds": {
+      "start": 2600000,
+      "end": 2699999,
+      "sealed_until_final": true
+    },
+    "public_train_seeds": {
+      "start": 2700000,
+      "end": 2700999
+    },
+    "public_valid_seeds": {
+      "start": 2710000,
+      "end": 2710999
+    },
+    "public_holdout_seeds": {
+      "start": 2720000,
+      "end": 2720999,
+      "sealed_until_final": true
+    }
+  }
+}

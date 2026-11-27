@@ -1,0 +1,10 @@
+species,old_supported_count,new_supported_count,added_supported,removed_supported,removed_unsupported_count,added_unsupported_count,embedded_top12_priors,illegal_priors_under_new
+garchomp,31,31,,,35,0,earthquake|dragon-claw|dragon-rush|aqua-tail|crunch|iron-head|poison-jab|strength|rock-climb|stone-edge|brick-break|iron-tail,
+spiritomb,10,10,,,47,0,dark-pulse|shadow-ball|feint-attack|psychic|ominous-wind|secret-power|shadow-sneak|shock-wave|water-pulse|silver-wind,
+lucario,32,32,,,42,0,aura-sphere|flash-cannon|focus-blast|brick-break|iron-tail|earthquake|dragon-pulse|psychic|extreme-speed|drain-punch|force-palm|dark-pulse,
+milotic,14,14,,,33,0,surf|hydro-pump|ice-beam|dragon-pulse|water-pulse|blizzard|aqua-tail|waterfall|swift|water-gun|iron-head|twister,
+roserade,13,13,,,31,0,sludge-bomb|energy-ball|giga-drain|magical-leaf|shadow-ball|mega-drain|swift|poison-jab|seed-bomb|secret-power|cut|bullet-seed,
+gastrodon,18,18,,,35,0,surf|earth-power|earthquake|muddy-water|waterfall|ice-beam|sludge-bomb|water-pulse|mud-bomb|blizzard|body-slam|strength,
+togekiss,26,26,,,43,0,air-slash|fire-blast|flamethrower|aura-sphere|heat-wave|psychic|swift|shadow-ball|air-cutter|signal-beam|shock-wave|water-pulse,
+glaceon,17,17,,,33,0,ice-beam|blizzard|shadow-ball|signal-beam|swift|water-pulse|ice-fang|aqua-tail|strength|iron-tail|headbutt|secret-power,
+porygon-z,20,20,,,41,0,tri-attack|ice-beam|thunderbolt|psychic|swift|thunder|dark-pulse|discharge|shadow-ball|blizzard|signal-beam|psybeam,

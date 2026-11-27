@@ -1,0 +1,57 @@
+{
+  "phase9_5_parity_audit_explanation": "Phase 9.5 recorded 323 compared decisions across 300 sandbox battles because src/phase9_5_stage_def.py explicitly sampled parity only on the first 20 battles (check_parity = bi < 20 -> 323 turns matched 323/323), while running all 300 battles and 4,826 turns through sandbox_fn. Phase 9.6 eliminates sampling with 100% coverage.",
+  "selected_finalist": "A_azurill",
+  "team_legal": true,
+  "team_errors": [],
+  "team_cost": 40,
+  "policy_sha256": "ab4c4b24abdf6e670b320abc730f4cef1a54a44db046350eaa1a295f49f96eea",
+  "policy_byte_identical_to_phase9": true,
+  "policy_size_bytes": 24614,
+  "official_policy_check": {
+    "valid": true,
+    "errors": [],
+    "latencies_ms": [
+      123.77,
+      0.47,
+      0.28
+    ],
+    "max_latency_ms": 123.77
+  },
+  "true_cold_start_ms_5_spawns": [
+    91.77,
+    89.46,
+    87.32,
+    94.05,
+    79.89
+  ],
+  "mean_cold_start_ms": 88.5,
+  "clean_directory_portability": {
+    "clean_dir_exit_code": 0,
+    "clean_dir_check_json": {
+      "valid": true,
+      "errors": [],
+      "latencies_ms": [
+        137.15,
+        0.4,
+        0.2
+      ],
+      "max_latency_ms": 137.15
+    }
+  },
+  "live_sandbox_battles": 120,
+  "live_sandbox_wins": 115,
+  "live_sandbox_win_rate": 0.9583,
+  "battle_level_parity_matched": 120,
+  "battle_level_parity_total": 120,
+  "turn_decisions_timed": 1989,
+  "turn_level_parity_matched": 1989,
+  "turn_level_parity_total": 1989,
+  "complete_100pct_turn_coverage": true,
+  "illegal_actions": 0,
+  "timeouts_ge_1000ms": 0,
+  "exceptions": 0,
+  "fallbacks": 0,
+  "steady_state_mean_ms": 0.606,
+  "steady_state_p95_ms": 0.905,
+  "steady_state_max_ms": 73.058
+}

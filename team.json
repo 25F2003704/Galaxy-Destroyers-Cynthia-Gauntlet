@@ -1,0 +1,56 @@
+[
+    {
+      "species": "azurill",
+      "moves": [
+        "body-slam",
+        "surf",
+        "ice-beam",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "slaking",
+      "moves": [
+        "ice-punch",
+        "earthquake",
+        "strength",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-punch",
+        "brick-break",
+        "night-slash",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "marill",
+      "moves": [
+        "aqua-jet",
+        "ice-beam",
+        "surf",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "kadabra",
+      "moves": [
+        "psychic",
+        "energy-ball",
+        "signal-beam",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "heracross",
+      "moves": [
+        "megahorn",
+        "brick-break",
+        "stone-edge",
+        "earthquake"
+      ]
+    }
+  ]

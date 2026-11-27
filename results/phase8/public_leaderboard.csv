@@ -1,0 +1,9 @@
+arm_label,policy,battles,wins,losses,win_rate,wilson_lo,wilson_hi,avg_turns_in_wins,fallbacks
+phase8_champion + P2 (coadapt_P2_high_ko),P2,200,193,7,0.965,0.92953,0.98294,13.114,0
+phase8_champion + P2_mean_threat,P2,200,192,8,0.96,0.92307,0.97959,13.161,0
+phase8_default_champion + P0,P0,200,171,29,0.855,0.79951,0.89711,12.819,0
+org_eval_script_team (run_1000) + org_best_ref,org_best,200,166,34,0.83,0.77184,0.87572,15.554,0
+phase3_champion + P2_mean_threat,P2,200,151,49,0.755,0.69096,0.80943,13.007,0
+phase8_non_slaking_pivot + P3,P3,200,107,93,0.535,0.46587,0.60281,16.748,0
+phase3_champion + P0,P0,200,42,158,0.21,0.15928,0.27165,13.714,0
+org_example_best_team + org_best_ref,org_best,200,0,200,0.0,0.0,0.01885,,0
