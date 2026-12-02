@@ -182,4 +182,4 @@ The following tools were used strictly as AI-assisted research and software engi
 
 - **ChatGPT (OpenAI):** Research planning, optimization strategy discussions, mathematical modelling guidance, experimental design, statistical interpretation, research report reviews, coding-agent prompt development and documentation guidance.
 - **OpenAI Codex:** Code implementation, debugging and research infrastructure assistance.
-- **Google Antigravity:** Code implementation, experimental automation, simulation execution, statistical verification, reproducibility checks and final submission packaging assistance.
+- **Google Antigravity:** Code implementation, experimental automation, simulation execution, statistical verification,reproducibility checks and final submission packaging assistance.
